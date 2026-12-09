@@ -13,6 +13,10 @@ covers the original game texts and leaves these lines alone on purpose, so they 
 4. Keep line breaks where the English text has them (long item descriptions wrap there).
 5. Send a pull request.
 
+`English/` and `Japanese/` start with the text that is in the game today, so you only
+need to change the lines you want to improve. In `Japanese/` some lines are still in
+English because our team never wrote a Japanese version: 日本語訳の改善も歓迎します。
+
 The launcher (1.0.11 and newer) downloads the file of the language a player picked and
 writes the translations into exactly these lines. Folder names are the same as in the
 community translation repository.
