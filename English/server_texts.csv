@@ -1,0 +1,1402 @@
+﻿id,japanese,english,translation
+rom\quest\q60301055.arc|ui\00_message\examine_message\quest\quest_examine_q60301055.gmd|#0,エントの去った跡に沢山の木が転がっている,Trees are scattered in the Ent's wake.,Trees are scattered in the Ent's wake.
+rom\quest\q60301056.arc|ui\00_message\examine_message\quest\quest_examine_q60301056.gmd|#0,見たこともない不思議な雰囲気の「閃きの果実」を貰った,"Received a [Fruit of Inspiration] with a
+never before seen, strange aura.","Received a [Fruit of Inspiration] with a
+never before seen, strange aura."
+rom\tutorial_guide.arc|ui\00_message\tutorial_guide\tutorial_guide.gmd|TUTORIAL_447,黒呪の迷宮 3.0,Bitterblack Maze 3.0,Bitterblack Maze 3.0
+rom\tutorial_guide.arc|ui\00_message\tutorial_guide\tutorial_guide.gmd|TUTORIAL_448,レリックウェポン,Relic Weapons,Relic Weapons
+rom\tutorial_guide.arc|ui\00_message\tutorial_guide\tutorial_guide.gmd|TUTORIAL_449,見た目コレクション,Transmog,Transmog
+rom\tutorial_guide.arc|ui\00_message\tutorial_guide\tutorial_guide.gmd|TUTORIAL_450,マスターランク,Master Rank,Master Rank
+rom\ui\gui_cmn.arc|ui\00_message\achievement\achievement_name.gmd|ACHIEVEMENT_NAME_4001,ハードコアファイター,Hardcore Fighter,Hardcore Fighter
+rom\ui\gui_cmn.arc|ui\00_message\achievement\achievement_name.gmd|ACHIEVEMENT_NAME_4002,ハードコアシーカー,Hardcore Seeker,Hardcore Seeker
+rom\ui\gui_cmn.arc|ui\00_message\achievement\achievement_name.gmd|ACHIEVEMENT_NAME_4003,ハードコアハンター,Hardcore Hunter,Hardcore Hunter
+rom\ui\gui_cmn.arc|ui\00_message\achievement\achievement_name.gmd|ACHIEVEMENT_NAME_4004,ハードコアプリースト,Hardcore Priest,Hardcore Priest
+rom\ui\gui_cmn.arc|ui\00_message\achievement\achievement_name.gmd|ACHIEVEMENT_NAME_4005,ハードコアシールドセージ,Hardcore Shield Sage,Hardcore Shield Sage
+rom\ui\gui_cmn.arc|ui\00_message\achievement\achievement_name.gmd|ACHIEVEMENT_NAME_4006,ハードコアソーサラー,Hardcore Sorcerer,Hardcore Sorcerer
+rom\ui\gui_cmn.arc|ui\00_message\achievement\achievement_name.gmd|ACHIEVEMENT_NAME_4007,ハードコアウォリアー,Hardcore Warrior,Hardcore Warrior
+rom\ui\gui_cmn.arc|ui\00_message\achievement\achievement_name.gmd|ACHIEVEMENT_NAME_4008,ハードコアエレメントアーチャー,Hardcore Element Archer,Hardcore Element Archer
+rom\ui\gui_cmn.arc|ui\00_message\achievement\achievement_name.gmd|ACHIEVEMENT_NAME_4009,ハードコアアルケミスト,Hardcore Alchemist,Hardcore Alchemist
+rom\ui\gui_cmn.arc|ui\00_message\achievement\achievement_name.gmd|ACHIEVEMENT_NAME_4010,ハードコアスピリットランサー,Hardcore Spirit Lancer,Hardcore Spirit Lancer
+rom\ui\gui_cmn.arc|ui\00_message\achievement\achievement_name.gmd|ACHIEVEMENT_NAME_4011,ハードコアハイセプター,Hardcore High Scepter,Hardcore High Scepter
+rom\ui\gui_cmn.arc|ui\00_message\achievement\achievement_name.gmd|ACHIEVEMENT_NAME_4012,レスタニアの覇者,Master of Lestania,Master of Lestania
+rom\ui\gui_cmn.arc|ui\00_message\achievement\achievement_name.gmd|ACHIEVEMENT_NAME_4013,ハイドラスレイヤー,Hydra Slayer,Hydra Slayer
+rom\ui\gui_cmn.arc|ui\00_message\achievement\achievement_name.gmd|ACHIEVEMENT_NAME_4014,大蛇の眼差し,Serpent's Gaze,Serpent's Gaze
+rom\ui\gui_cmn.arc|ui\00_message\achievement\achievement_name.gmd|ACHIEVEMENT_NAME_4015,首狩り,Head Hunter,Head Hunter
+rom\ui\gui_cmn.arc|ui\00_message\achievement\achievement_name.gmd|ACHIEVEMENT_NAME_4016,混沌の初心者,Chaos Beginner,Chaos Beginner
+rom\ui\gui_cmn.arc|ui\00_message\achievement\achievement_name.gmd|ACHIEVEMENT_NAME_4017,混沌の扇動者,Chaos Instigator,Chaos Instigator
+rom\ui\gui_cmn.arc|ui\00_message\achievement\achievement_name.gmd|ACHIEVEMENT_NAME_4018,混沌の古強者,Chaos Veteran,Chaos Veteran
+rom\ui\gui_cmn.arc|ui\00_message\achievement\achievement_name.gmd|ACHIEVEMENT_NAME_4019,混沌の熟練者,Chaos Expert,Chaos Expert
+rom\ui\gui_cmn.arc|ui\00_message\achievement\achievement_name.gmd|ACHIEVEMENT_NAME_4020,混沌の支配者,Chaos Master,Chaos Master
+rom\ui\gui_cmn.arc|ui\00_message\common\item_name.gmd|#21530,HCチケット,HC Ticket,HC Ticket
+rom\ui\gui_cmn.arc|ui\00_message\common\item_name.gmd|#21531,黒呪のリングボックス,Bitterblack Ring Chest,Bitterblack Ring Chest
+rom\ui\gui_cmn.arc|ui\00_message\common\item_name.gmd|#21532,雪だるまスーツ,Snowman Suit,Snowman Suit
+rom\ui\gui_cmn.arc|ui\00_message\common\item_name.gmd|#21533,蛇系にダメージ+9,Snake Slayer +9,Snake Slayer +9
+rom\ui\gui_cmn.arc|ui\00_message\common\item_name.gmd|#21534,蛇系にダメージ+12,Snake Slayer +12,Snake Slayer +12
+rom\ui\gui_cmn.arc|ui\00_message\common\item_name.gmd|#21535,蛇系にダメージ+15,Snake Slayer +15,Snake Slayer +15
+rom\ui\gui_cmn.arc|ui\00_message\common\item_name.gmd|#21536,蛇系にダメージ+18,Snake Slayer +18,Snake Slayer +18
+rom\ui\gui_cmn.arc|ui\00_message\common\item_name.gmd|#21537,蛇系にダメージ+21,Snake Slayer +21,Snake Slayer +21
+rom\ui\gui_cmn.arc|ui\00_message\common\item_name.gmd|#21538,蛇系にダメージ+24,Snake Slayer +24,Snake Slayer +24
+rom\ui\gui_cmn.arc|ui\00_message\common\item_name.gmd|#21539,蛇系にダメージ+27,Snake Slayer +27,Snake Slayer +27
+rom\ui\gui_cmn.arc|ui\00_message\common\item_name.gmd|#21540,蛇系にダメージ+30,Snake Slayer +30,Snake Slayer +30
+rom\ui\gui_cmn.arc|ui\00_message\common\item_name.gmd|#21541,蛇系にダメージ+33,Snake Slayer +33,Snake Slayer +33
+rom\ui\gui_cmn.arc|ui\00_message\common\item_name.gmd|#21542,蛇系にダメージ+36,Snake Slayer +36,Snake Slayer +36
+rom\ui\gui_cmn.arc|ui\00_message\common\item_name.gmd|#21543,蛇系にダメージ+39,Snake Slayer +39,Snake Slayer +39
+rom\ui\gui_cmn.arc|ui\00_message\common\item_name.gmd|#21544,蛇系にダメージ+42,Snake Slayer +42,Snake Slayer +42
+rom\ui\gui_cmn.arc|ui\00_message\common\item_name.gmd|#21545,蛇系にダメージ+45,Snake Slayer +45,Snake Slayer +45
+rom\ui\gui_cmn.arc|ui\00_message\common\item_name.gmd|#21546,蛇系にダメージ+48,Snake Slayer +48,Snake Slayer +48
+rom\ui\gui_cmn.arc|ui\00_message\common\item_name.gmd|#21547,蛇系にダメージ+51,Snake Slayer +51,Snake Slayer +51
+rom\ui\gui_cmn.arc|ui\00_message\common\item_name.gmd|#21548,蛇系にダメージ+54,Snake Slayer +54,Snake Slayer +54
+rom\ui\gui_cmn.arc|ui\00_message\common\item_name.gmd|#21549,蛇系にダメージ+57,Snake Slayer +57,Snake Slayer +57
+rom\ui\gui_cmn.arc|ui\00_message\common\item_name.gmd|#21550,蛇系にダメージ+60,Snake Slayer +60,Snake Slayer +60
+rom\ui\gui_cmn.arc|ui\00_message\common\item_name.gmd|#21551,蛇系にダメージ+63,Snake Slayer +63,Snake Slayer +63
+rom\ui\gui_cmn.arc|ui\00_message\common\item_name.gmd|#21552,蛇系にダメージ+66,Snake Slayer +66,Snake Slayer +66
+rom\ui\gui_cmn.arc|ui\00_message\common\item_name.gmd|#21553,蛇系にダメージ+69,Snake Slayer +69,Snake Slayer +69
+rom\ui\gui_cmn.arc|ui\00_message\common\item_name.gmd|#21554,蛇系にダメージ+72,Snake Slayer +72,Snake Slayer +72
+rom\ui\gui_cmn.arc|ui\00_message\common\item_name.gmd|#21555,蛇系にダメージ+75,Snake Slayer +75,Snake Slayer +75
+rom\ui\gui_cmn.arc|ui\00_message\common\item_name.gmd|#21556,蛇系にダメージ+78,Snake Slayer +78,Snake Slayer +78
+rom\ui\gui_cmn.arc|ui\00_message\common\item_name.gmd|#21557,蛇系にダメージ+81,Snake Slayer +81,Snake Slayer +81
+rom\ui\gui_cmn.arc|ui\00_message\common\item_name.gmd|#21558,蛇系にダメージ+84,Snake Slayer +84,Snake Slayer +84
+rom\ui\gui_cmn.arc|ui\00_message\common\item_name.gmd|#21559,蛇系にダメージ+87,Snake Slayer +87,Snake Slayer +87
+rom\ui\gui_cmn.arc|ui\00_message\common\item_name.gmd|#21560,蛇系にダメージ+90,Snake Slayer +90,Snake Slayer +90
+rom\ui\gui_cmn.arc|ui\00_message\common\item_name.gmd|#21561,不死王の聖剣,Deathless Kingsblade,Deathless Kingsblade
+rom\ui\gui_cmn.arc|ui\00_message\common\item_name.gmd|#21562,不死王の断界剣,Deathless Worldsplitter,Deathless Worldsplitter
+rom\ui\gui_cmn.arc|ui\00_message\common\item_name.gmd|#21563,不死王の城壁,Deathless Bastion,Deathless Bastion
+rom\ui\gui_cmn.arc|ui\00_message\common\item_name.gmd|#21564,不死王の双牙,Deathless Twin Fangs,Deathless Twin Fangs
+rom\ui\gui_cmn.arc|ui\00_message\common\item_name.gmd|#21565,不死王の星穿弓,Deathless Starpiercer,Deathless Starpiercer
+rom\ui\gui_cmn.arc|ui\00_message\common\item_name.gmd|#21566,不死王の巨神拳,Deathless Titan Fists,Deathless Titan Fists
+rom\ui\gui_cmn.arc|ui\00_message\common\item_name.gmd|#21567,不死王の陽光弓,Deathless Sunshot,Deathless Sunshot
+rom\ui\gui_cmn.arc|ui\00_message\common\item_name.gmd|#21568,不死王の光輪杖,Deathless Halo,Deathless Halo
+rom\ui\gui_cmn.arc|ui\00_message\common\item_name.gmd|#21569,不死王の蝕杖,Deathless Eclipse,Deathless Eclipse
+rom\ui\gui_cmn.arc|ui\00_message\common\item_name.gmd|#21570,不死王の天槍,Deathless Skyspear,Deathless Skyspear
+rom\ui\gui_cmn.arc|ui\00_message\common\item_name.gmd|#21571,不死王の月刃,Deathless Crescent,Deathless Crescent
+rom\ui\gui_cmn.arc|ui\00_message\common\item_name.gmd|#21572,聖夜のホーリースティレット【氷雪】,Holy Night's Holly Stiletto (Frost),Holy Night's Holly Stiletto (Frost)
+rom\ui\gui_cmn.arc|ui\00_message\common\item_name.gmd|#21573,聖夜のホーリースティレット【常緑】,Holy Night's Holly Stiletto (Evergreen),Holy Night's Holly Stiletto (Evergreen)
+rom\ui\gui_cmn.arc|ui\00_message\common\item_name.gmd|#21574,聖夜のリースシールド【氷雪】,Holy Night's Wreath Shield (Frost),Holy Night's Wreath Shield (Frost)
+rom\ui\gui_cmn.arc|ui\00_message\common\item_name.gmd|#21575,聖夜のリースシールド【常緑】,Holy Night's Wreath Shield (Evergreen),Holy Night's Wreath Shield (Evergreen)
+rom\ui\gui_cmn.arc|ui\00_message\common\item_name.gmd|#21576,聖夜のキャンドルブレード【氷雪】,Holy Night's Candle Blade (Frost),Holy Night's Candle Blade (Frost)
+rom\ui\gui_cmn.arc|ui\00_message\common\item_name.gmd|#21577,聖夜のキャンドルブレード【常緑】,Holy Night's Candle Blade (Evergreen),Holy Night's Candle Blade (Evergreen)
+rom\ui\gui_cmn.arc|ui\00_message\common\item_name.gmd|#21578,聖夜のスレッドガード【氷雪】,Holy Night's Sled Guard (Frost),Holy Night's Sled Guard (Frost)
+rom\ui\gui_cmn.arc|ui\00_message\common\item_name.gmd|#21579,聖夜のスレッドガード【常緑】,Holy Night's Sled Guard (Evergreen),Holy Night's Sled Guard (Evergreen)
+rom\ui\gui_cmn.arc|ui\00_message\common\item_name.gmd|#21580,聖夜のスターロッド【氷雪】,Holy Night's Star Rod (Frost),Holy Night's Star Rod (Frost)
+rom\ui\gui_cmn.arc|ui\00_message\common\item_name.gmd|#21581,聖夜のスターロッド【常緑】,Holy Night's Star Rod (Evergreen),Holy Night's Star Rod (Evergreen)
+rom\ui\gui_cmn.arc|ui\00_message\common\item_name.gmd|#21582,聖夜のレッグスダガー【氷雪】,Holy Night's Leg Daggers (Frost),Holy Night's Leg Daggers (Frost)
+rom\ui\gui_cmn.arc|ui\00_message\common\item_name.gmd|#21583,聖夜のレッグスダガー【常緑】,Holy Night's Leg Daggers (Evergreen),Holy Night's Leg Daggers (Evergreen)
+rom\ui\gui_cmn.arc|ui\00_message\common\item_name.gmd|#21584,聖夜のタネンバウムボウ【氷雪】,Holy Night's Tannenbaum Bow (Frost),Holy Night's Tannenbaum Bow (Frost)
+rom\ui\gui_cmn.arc|ui\00_message\common\item_name.gmd|#21585,聖夜のタネンバウムボウ【常緑】,Holy Night's Tannenbaum Bow (Evergreen),Holy Night's Tannenbaum Bow (Evergreen)
+rom\ui\gui_cmn.arc|ui\00_message\common\item_name.gmd|#21586,聖夜のクロースガントレット【氷雪】,Holy Night's Claus Gauntlet (Frost),Holy Night's Claus Gauntlet (Frost)
+rom\ui\gui_cmn.arc|ui\00_message\common\item_name.gmd|#21587,聖夜のクロースガントレット【常緑】,Holy Night's Claus Gauntlet (Evergreen),Holy Night's Claus Gauntlet (Evergreen)
+rom\ui\gui_cmn.arc|ui\00_message\common\item_name.gmd|#21588,聖夜のファースペル【氷雪】,Holy Night's Fir Spell (Frost),Holy Night's Fir Spell (Frost)
+rom\ui\gui_cmn.arc|ui\00_message\common\item_name.gmd|#21589,聖夜のファースペル【常緑】,Holy Night's Fir Spell (Evergreen),Holy Night's Fir Spell (Evergreen)
+rom\ui\gui_cmn.arc|ui\00_message\common\item_name.gmd|#21590,聖夜のキャンディケイン【氷雪】,Holy Night's Candy Cane (Frost),Holy Night's Candy Cane (Frost)
+rom\ui\gui_cmn.arc|ui\00_message\common\item_name.gmd|#21591,聖夜のキャンディケイン【常緑】,Holy Night's Candy Cane (Evergreen),Holy Night's Candy Cane (Evergreen)
+rom\ui\gui_cmn.arc|ui\00_message\common\item_name.gmd|#21592,聖夜のブーツワンズ【氷雪】,Holy Night's Boot Wand (Frost),Holy Night's Boot Wand (Frost)
+rom\ui\gui_cmn.arc|ui\00_message\common\item_name.gmd|#21593,聖夜のブーツワンズ【常緑】,Holy Night's Boot Wand (Evergreen),Holy Night's Boot Wand (Evergreen)
+rom\ui\gui_cmn.arc|ui\00_message\common\item_name.gmd|#21594,聖夜のツリーランス【氷雪】,Holy Night's Tree Lance (Frost),Holy Night's Tree Lance (Frost)
+rom\ui\gui_cmn.arc|ui\00_message\common\item_name.gmd|#21595,聖夜のツリーランス【常緑】,Holy Night's Tree Lance (Evergreen),Holy Night's Tree Lance (Evergreen)
+rom\ui\gui_cmn.arc|ui\00_message\common\item_name.gmd|#21596,クリスマスオーナメントハット【氷雪】,Christmas Ornament Hat (Frost),Christmas Ornament Hat (Frost)
+rom\ui\gui_cmn.arc|ui\00_message\common\item_name.gmd|#21597,クリスマスオーナメントハット【常緑】,Christmas Ornament Hat (Evergreen),Christmas Ornament Hat (Evergreen)
+rom\ui\gui_cmn.arc|ui\00_message\common\item_name.gmd|#21598,サンタのローブコート【氷雪】,Santa's Robe Coat (Frost),Santa's Robe Coat (Frost)
+rom\ui\gui_cmn.arc|ui\00_message\common\item_name.gmd|#21599,サンタのローブコート【常緑】,Santa's Robe Coat (Evergreen),Santa's Robe Coat (Evergreen)
+rom\ui\gui_cmn.arc|ui\00_message\enemy\enemy_name.gmd|ENEMY_NAME_428,雪だるま,Snowman,Snowman
+rom\ui\gui_cmn.arc|ui\00_message\named\named_param.gmd|namedparam_3251,シャドウグリフィン, Shadow Griffin , Shadow Griffin 
+rom\ui\item_info.arc|ui\00_message\common\item_info.gmd|#21506,"サーバー全体で獲得できる経験値を
+10分間2倍にするチケット
+使用する枚数により
+時間を延長することができる","A ticket that doubles the experience earned
+on the whole server for 10 minutes.
+Using more tickets extends the duration.","A ticket that doubles the experience earned
+on the whole server for 10 minutes.
+Using more tickets extends the duration."
+rom\ui\item_info.arc|ui\00_message\common\item_info.gmd|#21507,"サーバー全体で消費アイテムと素材の
+ドロップ数を10分間1個増やすチケット
+使用する枚数により
+時間を延長することができる","A ticket that adds one more item to every
+consumable and material drop on the whole server
+for 10 minutes. Using more tickets extends the duration.","A ticket that adds one more item to every
+consumable and material drop on the whole server
+for 10 minutes. Using more tickets extends the duration."
+rom\ui\item_info.arc|ui\00_message\common\item_info.gmd|#21508,"サーバー全体で獲得できるゴールドを
+10分間2倍にするチケット
+使用する枚数により
+時間を延長することができる","A ticket that doubles the Gold earned
+on the whole server for 10 minutes.
+Using more tickets extends the duration.","A ticket that doubles the Gold earned
+on the whole server for 10 minutes.
+Using more tickets extends the duration."
+rom\ui\item_info.arc|ui\00_message\common\item_info.gmd|#21509,"サーバー全体で獲得できるブラッドオーブを
+10分間2倍にするチケット
+使用する枚数により
+時間を延長することができる","A ticket that doubles the Blood Orbs earned
+on the whole server for 10 minutes.
+Using more tickets extends the duration.","A ticket that doubles the Blood Orbs earned
+on the whole server for 10 minutes.
+Using more tickets extends the duration."
+rom\ui\item_info.arc|ui\00_message\common\item_info.gmd|#21510,"サーバー全体で獲得できるハイオーブを
+10分間2倍にするチケット
+使用する枚数により
+時間を延長することができる","A ticket that doubles the High Orbs earned
+on the whole server for 10 minutes.
+Using more tickets extends the duration.","A ticket that doubles the High Orbs earned
+on the whole server for 10 minutes.
+Using more tickets extends the duration."
+rom\ui\item_info.arc|ui\00_message\common\item_info.gmd|#21511,"サーバー全体で獲得できるジョブポイントを
+10分間2倍にするチケット
+使用する枚数により
+時間を延長することができる","A ticket that doubles the Job Points earned
+on the whole server for 10 minutes.
+Using more tickets extends the duration.","A ticket that doubles the Job Points earned
+on the whole server for 10 minutes.
+Using more tickets extends the duration."
+rom\ui\item_info.arc|ui\00_message\common\item_info.gmd|#21512,"サーバー全体で獲得できるエリアポイントを
+10分間2倍にするチケット
+使用する枚数により
+時間を延長することができる","A ticket that doubles the Area Points earned
+on the whole server for 10 minutes.
+Using more tickets extends the duration.","A ticket that doubles the Area Points earned
+on the whole server for 10 minutes.
+Using more tickets extends the duration."
+rom\ui\item_info.arc|ui\00_message\common\item_info.gmd|#21513,"サーバー全体で獲得できるプレイポイントを
+10分間2倍にするチケット
+使用する枚数により
+時間を延長することができる","A ticket that doubles the Play Points earned
+on the whole server for 10 minutes.
+Using more tickets extends the duration.","A ticket that doubles the Play Points earned
+on the whole server for 10 minutes.
+Using more tickets extends the duration."
+rom\ui\item_info.arc|ui\00_message\common\item_info.gmd|#21514,"サーバー全体で獲得できるリムを
+10分間2倍にするチケット
+使用する枚数により
+時間を延長することができる","A ticket that doubles the Rift Points earned
+on the whole server for 10 minutes.
+Using more tickets extends the duration.","A ticket that doubles the Rift Points earned
+on the whole server for 10 minutes.
+Using more tickets extends the duration."
+rom\ui\item_info.arc|ui\00_message\common\item_info.gmd|#21515,"ヴォイドより生まれしレリックウェポン
+訓練官のもとでレリックレベルを上げると
+強くなる","A relic weapon born of the Void.
+Raise its relic level at the Trainer
+to make it stronger.","A relic weapon born of the Void.
+Raise its relic level at the Trainer
+to make it stronger."
+rom\ui\item_info.arc|ui\00_message\common\item_info.gmd|#21516,"ヴォイドより生まれしレリックウェポン
+訓練官のもとでレリックレベルを上げると
+強くなる","A relic weapon born of the Void.
+Raise its relic level at the Trainer
+to make it stronger.","A relic weapon born of the Void.
+Raise its relic level at the Trainer
+to make it stronger."
+rom\ui\item_info.arc|ui\00_message\common\item_info.gmd|#21517,"ヴォイドより生まれしレリックウェポン
+訓練官のもとでレリックレベルを上げると
+強くなる","A relic weapon born of the Void.
+Raise its relic level at the Trainer
+to make it stronger.","A relic weapon born of the Void.
+Raise its relic level at the Trainer
+to make it stronger."
+rom\ui\item_info.arc|ui\00_message\common\item_info.gmd|#21518,"ヴォイドより生まれしレリックウェポン
+訓練官のもとでレリックレベルを上げると
+強くなる","A relic weapon born of the Void.
+Raise its relic level at the Trainer
+to make it stronger.","A relic weapon born of the Void.
+Raise its relic level at the Trainer
+to make it stronger."
+rom\ui\item_info.arc|ui\00_message\common\item_info.gmd|#21519,"ヴォイドより生まれしレリックウェポン
+訓練官のもとでレリックレベルを上げると
+強くなる","A relic weapon born of the Void.
+Raise its relic level at the Trainer
+to make it stronger.","A relic weapon born of the Void.
+Raise its relic level at the Trainer
+to make it stronger."
+rom\ui\item_info.arc|ui\00_message\common\item_info.gmd|#21520,"ヴォイドより生まれしレリックウェポン
+訓練官のもとでレリックレベルを上げると
+強くなる","A relic weapon born of the Void.
+Raise its relic level at the Trainer
+to make it stronger.","A relic weapon born of the Void.
+Raise its relic level at the Trainer
+to make it stronger."
+rom\ui\item_info.arc|ui\00_message\common\item_info.gmd|#21521,"ヴォイドより生まれしレリックウェポン
+訓練官のもとでレリックレベルを上げると
+強くなる","A relic weapon born of the Void.
+Raise its relic level at the Trainer
+to make it stronger.","A relic weapon born of the Void.
+Raise its relic level at the Trainer
+to make it stronger."
+rom\ui\item_info.arc|ui\00_message\common\item_info.gmd|#21522,"ヴォイドより生まれしレリックウェポン
+訓練官のもとでレリックレベルを上げると
+強くなる","A relic weapon born of the Void.
+Raise its relic level at the Trainer
+to make it stronger.","A relic weapon born of the Void.
+Raise its relic level at the Trainer
+to make it stronger."
+rom\ui\item_info.arc|ui\00_message\common\item_info.gmd|#21523,"ヴォイドより生まれしレリックウェポン
+訓練官のもとでレリックレベルを上げると
+強くなる","A relic weapon born of the Void.
+Raise its relic level at the Trainer
+to make it stronger.","A relic weapon born of the Void.
+Raise its relic level at the Trainer
+to make it stronger."
+rom\ui\item_info.arc|ui\00_message\common\item_info.gmd|#21524,"ヴォイドより生まれしレリックウェポン
+訓練官のもとでレリックレベルを上げると
+強くなる","A relic weapon born of the Void.
+Raise its relic level at the Trainer
+to make it stronger.","A relic weapon born of the Void.
+Raise its relic level at the Trainer
+to make it stronger."
+rom\ui\item_info.arc|ui\00_message\common\item_info.gmd|#21525,"ヴォイドより生まれしレリックウェポン
+訓練官のもとでレリックレベルを上げると
+強くなる","A relic weapon born of the Void.
+Raise its relic level at the Trainer
+to make it stronger.","A relic weapon born of the Void.
+Raise its relic level at the Trainer
+to make it stronger."
+rom\ui\item_info.arc|ui\00_message\common\item_info.gmd|#21526,ヴォイドより生まれし盾,A shield born of the Void.,A shield born of the Void.
+rom\ui\item_info.arc|ui\00_message\common\item_info.gmd|#21527,ヴォイドより生まれしトーチ,A torch born of the Void.,A torch born of the Void.
+rom\ui\item_info.arc|ui\00_message\common\item_info.gmd|#21528,"ヴォイドの力を宿した結晶
+レリックウェポンのレベルを上げるのに使う","A crystal steeped in the power of the Void.
+Used to raise the level of relic weapons.","A crystal steeped in the power of the Void.
+Used to raise the level of relic weapons."
+rom\ui\item_info.arc|ui\00_message\common\item_info.gmd|#21529,"ヴォイドの力が凝縮された結晶
+レリックウェポンを高いレベルへ上げるのに使う","A highly concentrated crystal of Void power.
+Used to raise relic weapons to higher levels.","A highly concentrated crystal of Void power.
+Used to raise relic weapons to higher levels."
+rom\ui\item_info.arc|ui\00_message\common\item_info.gmd|#21530,"ハードコアモードで生き抜いた証
+特別な生産の素材として使われる","A proof of survival earned in Hardcore Mode.
+Used as a material for special crafts.","A proof of survival earned in Hardcore Mode.
+Used as a material for special crafts."
+rom\ui\item_info.arc|ui\00_message\common\item_info.gmd|#21531,"黒呪の迷宮でのみ入手できるアイテム
+頑丈な造りに強固な封印が施された箱
+開けるには特殊な技術が必要","An item that can only be obtained in the
+Bitterblack Maze.
+A sturdy box with a strong seal.
+Special techniques are required to open it.","An item that can only be obtained in the
+Bitterblack Maze.
+A sturdy box with a strong seal.
+Special techniques are required to open it."
+rom\ui\item_info.arc|ui\00_message\common\item_info.gmd|#21532,"全身を雪だるまに変える着ぐるみ
+シルクハットとにんじんの鼻
+あたたかいクリスマスのマフラー付き","A full-body snowman costume.
+Comes with a top hat, carrot nose
+and a warm Christmas scarf.","A full-body snowman costume.
+Comes with a top hat, carrot nose
+and a warm Christmas scarf."
+rom\ui\item_info.arc|ui\00_message\common\item_info.gmd|#21533,対敵特効【蛇】を付加する,"""Snake Slayer"" added.","""Snake Slayer"" added."
+rom\ui\item_info.arc|ui\00_message\common\item_info.gmd|#21534,対敵特効【蛇】を付加する,"""Snake Slayer"" added.","""Snake Slayer"" added."
+rom\ui\item_info.arc|ui\00_message\common\item_info.gmd|#21535,対敵特効【蛇】を付加する,"""Snake Slayer"" added.","""Snake Slayer"" added."
+rom\ui\item_info.arc|ui\00_message\common\item_info.gmd|#21536,対敵特効【蛇】を付加する,"""Snake Slayer"" added.","""Snake Slayer"" added."
+rom\ui\item_info.arc|ui\00_message\common\item_info.gmd|#21537,対敵特効【蛇】を付加する,"""Snake Slayer"" added.","""Snake Slayer"" added."
+rom\ui\item_info.arc|ui\00_message\common\item_info.gmd|#21538,対敵特効【蛇】を付加する,"""Snake Slayer"" added.","""Snake Slayer"" added."
+rom\ui\item_info.arc|ui\00_message\common\item_info.gmd|#21539,対敵特効【蛇】を付加する,"""Snake Slayer"" added.","""Snake Slayer"" added."
+rom\ui\item_info.arc|ui\00_message\common\item_info.gmd|#21540,対敵特効【蛇】を付加する,"""Snake Slayer"" added.","""Snake Slayer"" added."
+rom\ui\item_info.arc|ui\00_message\common\item_info.gmd|#21541,対敵特効【蛇】を付加する,"""Snake Slayer"" added.","""Snake Slayer"" added."
+rom\ui\item_info.arc|ui\00_message\common\item_info.gmd|#21542,対敵特効【蛇】を付加する,"""Snake Slayer"" added.","""Snake Slayer"" added."
+rom\ui\item_info.arc|ui\00_message\common\item_info.gmd|#21543,対敵特効【蛇】を付加する,"""Snake Slayer"" added.","""Snake Slayer"" added."
+rom\ui\item_info.arc|ui\00_message\common\item_info.gmd|#21544,対敵特効【蛇】を付加する,"""Snake Slayer"" added.","""Snake Slayer"" added."
+rom\ui\item_info.arc|ui\00_message\common\item_info.gmd|#21545,対敵特効【蛇】を付加する,"""Snake Slayer"" added.","""Snake Slayer"" added."
+rom\ui\item_info.arc|ui\00_message\common\item_info.gmd|#21546,対敵特効【蛇】を付加する,"""Snake Slayer"" added.","""Snake Slayer"" added."
+rom\ui\item_info.arc|ui\00_message\common\item_info.gmd|#21547,対敵特効【蛇】を付加する,"""Snake Slayer"" added.","""Snake Slayer"" added."
+rom\ui\item_info.arc|ui\00_message\common\item_info.gmd|#21548,対敵特効【蛇】を付加する,"""Snake Slayer"" added.","""Snake Slayer"" added."
+rom\ui\item_info.arc|ui\00_message\common\item_info.gmd|#21549,対敵特効【蛇】を付加する,"""Snake Slayer"" added.","""Snake Slayer"" added."
+rom\ui\item_info.arc|ui\00_message\common\item_info.gmd|#21550,対敵特効【蛇】を付加する,"""Snake Slayer"" added.","""Snake Slayer"" added."
+rom\ui\item_info.arc|ui\00_message\common\item_info.gmd|#21551,対敵特効【蛇】を付加する,"""Snake Slayer"" added.","""Snake Slayer"" added."
+rom\ui\item_info.arc|ui\00_message\common\item_info.gmd|#21552,対敵特効【蛇】を付加する,"""Snake Slayer"" added.","""Snake Slayer"" added."
+rom\ui\item_info.arc|ui\00_message\common\item_info.gmd|#21553,対敵特効【蛇】を付加する,"""Snake Slayer"" added.","""Snake Slayer"" added."
+rom\ui\item_info.arc|ui\00_message\common\item_info.gmd|#21554,対敵特効【蛇】を付加する,"""Snake Slayer"" added.","""Snake Slayer"" added."
+rom\ui\item_info.arc|ui\00_message\common\item_info.gmd|#21555,対敵特効【蛇】を付加する,"""Snake Slayer"" added.","""Snake Slayer"" added."
+rom\ui\item_info.arc|ui\00_message\common\item_info.gmd|#21556,対敵特効【蛇】を付加する,"""Snake Slayer"" added.","""Snake Slayer"" added."
+rom\ui\item_info.arc|ui\00_message\common\item_info.gmd|#21557,対敵特効【蛇】を付加する,"""Snake Slayer"" added.","""Snake Slayer"" added."
+rom\ui\item_info.arc|ui\00_message\common\item_info.gmd|#21558,対敵特効【蛇】を付加する,"""Snake Slayer"" added.","""Snake Slayer"" added."
+rom\ui\item_info.arc|ui\00_message\common\item_info.gmd|#21559,対敵特効【蛇】を付加する,"""Snake Slayer"" added.","""Snake Slayer"" added."
+rom\ui\item_info.arc|ui\00_message\common\item_info.gmd|#21560,対敵特効【蛇】を付加する,"""Snake Slayer"" added.","""Snake Slayer"" added."
+rom\ui\item_info.arc|ui\00_message\common\item_info.gmd|#21561,"一度も倒れなかった者のために鍛えられた
+ハードコアを制した不死王だけが持つ黄金
+力は宿らず、ただ栄光のみを宿す","Forged for those who never fell.
+Only the Deathless who conquered
+Hardcore mode may wield this gold.
+It bears no power, only glory.","Forged for those who never fell.
+Only the Deathless who conquered
+Hardcore mode may wield this gold.
+It bears no power, only glory."
+rom\ui\item_info.arc|ui\00_message\common\item_info.gmd|#21562,"一度も倒れなかった者のために鍛えられた
+ハードコアを制した不死王だけが持つ黄金
+力は宿らず、ただ栄光のみを宿す","Forged for those who never fell.
+Only the Deathless who conquered
+Hardcore mode may wield this gold.
+It bears no power, only glory.","Forged for those who never fell.
+Only the Deathless who conquered
+Hardcore mode may wield this gold.
+It bears no power, only glory."
+rom\ui\item_info.arc|ui\00_message\common\item_info.gmd|#21563,"一度も倒れなかった者のために鍛えられた
+ハードコアを制した不死王だけが持つ黄金
+力は宿らず、ただ栄光のみを宿す","Forged for those who never fell.
+Only the Deathless who conquered
+Hardcore mode may wield this gold.
+It bears no power, only glory.","Forged for those who never fell.
+Only the Deathless who conquered
+Hardcore mode may wield this gold.
+It bears no power, only glory."
+rom\ui\item_info.arc|ui\00_message\common\item_info.gmd|#21564,"一度も倒れなかった者のために鍛えられた
+ハードコアを制した不死王だけが持つ黄金
+力は宿らず、ただ栄光のみを宿す","Forged for those who never fell.
+Only the Deathless who conquered
+Hardcore mode may wield this gold.
+It bears no power, only glory.","Forged for those who never fell.
+Only the Deathless who conquered
+Hardcore mode may wield this gold.
+It bears no power, only glory."
+rom\ui\item_info.arc|ui\00_message\common\item_info.gmd|#21565,"一度も倒れなかった者のために鍛えられた
+ハードコアを制した不死王だけが持つ黄金
+力は宿らず、ただ栄光のみを宿す","Forged for those who never fell.
+Only the Deathless who conquered
+Hardcore mode may wield this gold.
+It bears no power, only glory.","Forged for those who never fell.
+Only the Deathless who conquered
+Hardcore mode may wield this gold.
+It bears no power, only glory."
+rom\ui\item_info.arc|ui\00_message\common\item_info.gmd|#21566,"一度も倒れなかった者のために鍛えられた
+ハードコアを制した不死王だけが持つ黄金
+力は宿らず、ただ栄光のみを宿す","Forged for those who never fell.
+Only the Deathless who conquered
+Hardcore mode may wield this gold.
+It bears no power, only glory.","Forged for those who never fell.
+Only the Deathless who conquered
+Hardcore mode may wield this gold.
+It bears no power, only glory."
+rom\ui\item_info.arc|ui\00_message\common\item_info.gmd|#21567,"一度も倒れなかった者のために鍛えられた
+ハードコアを制した不死王だけが持つ黄金
+力は宿らず、ただ栄光のみを宿す","Forged for those who never fell.
+Only the Deathless who conquered
+Hardcore mode may wield this gold.
+It bears no power, only glory.","Forged for those who never fell.
+Only the Deathless who conquered
+Hardcore mode may wield this gold.
+It bears no power, only glory."
+rom\ui\item_info.arc|ui\00_message\common\item_info.gmd|#21568,"一度も倒れなかった者のために鍛えられた
+ハードコアを制した不死王だけが持つ黄金
+力は宿らず、ただ栄光のみを宿す","Forged for those who never fell.
+Only the Deathless who conquered
+Hardcore mode may wield this gold.
+It bears no power, only glory.","Forged for those who never fell.
+Only the Deathless who conquered
+Hardcore mode may wield this gold.
+It bears no power, only glory."
+rom\ui\item_info.arc|ui\00_message\common\item_info.gmd|#21569,"一度も倒れなかった者のために鍛えられた
+ハードコアを制した不死王だけが持つ黄金
+力は宿らず、ただ栄光のみを宿す","Forged for those who never fell.
+Only the Deathless who conquered
+Hardcore mode may wield this gold.
+It bears no power, only glory.","Forged for those who never fell.
+Only the Deathless who conquered
+Hardcore mode may wield this gold.
+It bears no power, only glory."
+rom\ui\item_info.arc|ui\00_message\common\item_info.gmd|#21570,"一度も倒れなかった者のために鍛えられた
+ハードコアを制した不死王だけが持つ黄金
+力は宿らず、ただ栄光のみを宿す","Forged for those who never fell.
+Only the Deathless who conquered
+Hardcore mode may wield this gold.
+It bears no power, only glory.","Forged for those who never fell.
+Only the Deathless who conquered
+Hardcore mode may wield this gold.
+It bears no power, only glory."
+rom\ui\item_info.arc|ui\00_message\common\item_info.gmd|#21571,"一度も倒れなかった者のために鍛えられた
+ハードコアを制した不死王だけが持つ黄金
+力は宿らず、ただ栄光のみを宿す","Forged for those who never fell.
+Only the Deathless who conquered
+Hardcore mode may wield this gold.
+It bears no power, only glory.","Forged for those who never fell.
+Only the Deathless who conquered
+Hardcore mode may wield this gold.
+It bears no power, only glory."
+rom\ui\uGUIAchievement.arc|ui\00_message\achievement\achievement_info.gmd|ACHIEVEMENT_INFO_4001,ハードコアモードでファイターのレベルを95にする,Reach Lv 95 as Fighter in Hardcore Mode,Reach Lv 95 as Fighter in Hardcore Mode
+rom\ui\uGUIAchievement.arc|ui\00_message\achievement\achievement_info.gmd|ACHIEVEMENT_INFO_4002,ハードコアモードでシーカーのレベルを95にする,Reach Lv 95 as Seeker in Hardcore Mode,Reach Lv 95 as Seeker in Hardcore Mode
+rom\ui\uGUIAchievement.arc|ui\00_message\achievement\achievement_info.gmd|ACHIEVEMENT_INFO_4003,ハードコアモードでハンターのレベルを95にする,Reach Lv 95 as Hunter in Hardcore Mode,Reach Lv 95 as Hunter in Hardcore Mode
+rom\ui\uGUIAchievement.arc|ui\00_message\achievement\achievement_info.gmd|ACHIEVEMENT_INFO_4004,ハードコアモードでプリーストのレベルを95にする,Reach Lv 95 as Priest in Hardcore Mode,Reach Lv 95 as Priest in Hardcore Mode
+rom\ui\uGUIAchievement.arc|ui\00_message\achievement\achievement_info.gmd|ACHIEVEMENT_INFO_4005,ハードコアモードでシールドセージのレベルを95にする,Reach Lv 95 as Shield Sage in Hardcore Mode,Reach Lv 95 as Shield Sage in Hardcore Mode
+rom\ui\uGUIAchievement.arc|ui\00_message\achievement\achievement_info.gmd|ACHIEVEMENT_INFO_4006,ハードコアモードでソーサラーのレベルを95にする,Reach Lv 95 as Sorcerer in Hardcore Mode,Reach Lv 95 as Sorcerer in Hardcore Mode
+rom\ui\uGUIAchievement.arc|ui\00_message\achievement\achievement_info.gmd|ACHIEVEMENT_INFO_4007,ハードコアモードでウォリアーのレベルを95にする,Reach Lv 95 as Warrior in Hardcore Mode,Reach Lv 95 as Warrior in Hardcore Mode
+rom\ui\uGUIAchievement.arc|ui\00_message\achievement\achievement_info.gmd|ACHIEVEMENT_INFO_4008,ハードコアモードでエレメントアーチャーのレベルを95にする,Reach Lv 95 as Element Archer in Hardcore Mode,Reach Lv 95 as Element Archer in Hardcore Mode
+rom\ui\uGUIAchievement.arc|ui\00_message\achievement\achievement_info.gmd|ACHIEVEMENT_INFO_4009,ハードコアモードでアルケミストのレベルを95にする,Reach Lv 95 as Alchemist in Hardcore Mode,Reach Lv 95 as Alchemist in Hardcore Mode
+rom\ui\uGUIAchievement.arc|ui\00_message\achievement\achievement_info.gmd|ACHIEVEMENT_INFO_4010,ハードコアモードでスピリットランサーのレベルを95にする,Reach Lv 95 as Spirit Lancer in Hardcore Mode,Reach Lv 95 as Spirit Lancer in Hardcore Mode
+rom\ui\uGUIAchievement.arc|ui\00_message\achievement\achievement_info.gmd|ACHIEVEMENT_INFO_4011,ハードコアモードでハイセプターのレベルを95にする,Reach Lv 95 as High Scepter in Hardcore Mode,Reach Lv 95 as High Scepter in Hardcore Mode
+rom\ui\uGUIAchievement.arc|ui\00_message\achievement\achievement_info.gmd|ACHIEVEMENT_INFO_4012,"ハードコアモードで全てのジョブの
+レベルを95にする","Reach Lv 95 with every vocation
+in Hardcore Mode","Reach Lv 95 with every vocation
+in Hardcore Mode"
+rom\ui\uGUIAchievement.arc|ui\00_message\achievement\achievement_info.gmd|ACHIEVEMENT_INFO_4013,ハイドラを50体討伐する,Defeat 50 Hydras,Defeat 50 Hydras
+rom\ui\uGUIAchievement.arc|ui\00_message\achievement\achievement_info.gmd|ACHIEVEMENT_INFO_4014,ハイドラを200体討伐する,Defeat 200 Hydras,Defeat 200 Hydras
+rom\ui\uGUIAchievement.arc|ui\00_message\achievement\achievement_info.gmd|ACHIEVEMENT_INFO_4015,ハイドラを500体討伐する,Defeat 500 Hydras,Defeat 500 Hydras
+rom\ui\uGUIAchievement.arc|ui\00_message\achievement\achievement_info.gmd|ACHIEVEMENT_INFO_4016,"ビターブラックメイズ3.0で
+100フロアを踏破する","Clear 100 floors
+in Bitterblack Maze 3.0","Clear 100 floors
+in Bitterblack Maze 3.0"
+rom\ui\uGUIAchievement.arc|ui\00_message\achievement\achievement_info.gmd|ACHIEVEMENT_INFO_4017,"ビターブラックメイズ3.0で
+500フロアを踏破する","Clear 500 floors
+in Bitterblack Maze 3.0","Clear 500 floors
+in Bitterblack Maze 3.0"
+rom\ui\uGUIAchievement.arc|ui\00_message\achievement\achievement_info.gmd|ACHIEVEMENT_INFO_4018,"ビターブラックメイズ3.0で
+2000フロアを踏破する","Clear 2000 floors
+in Bitterblack Maze 3.0","Clear 2000 floors
+in Bitterblack Maze 3.0"
+rom\ui\uGUIAchievement.arc|ui\00_message\achievement\achievement_info.gmd|ACHIEVEMENT_INFO_4019,"ビターブラックメイズ3.0で
+5000フロアを踏破する","Clear 5000 floors
+in Bitterblack Maze 3.0","Clear 5000 floors
+in Bitterblack Maze 3.0"
+rom\ui\uGUIAchievement.arc|ui\00_message\achievement\achievement_info.gmd|ACHIEVEMENT_INFO_4020,"ビターブラックメイズ3.0で
+10000フロアを踏破する","Clear 10000 floors
+in Bitterblack Maze 3.0","Clear 10000 floors
+in Bitterblack Maze 3.0"
+rom\quest\q50901001.arc|ui\00_message\quest_info\q50901001_00.gmd|q50901001_00_49,"いたずら好きの雪だるまたちが
+淀みの地にあふれ、巨大な雪だるまが率いている
+群れを打ち払い、輝く雪の結晶を手に入れよ","Mischievous snowmen have overrun the
+stagnant land and a giant one leads them.
+Melt their ranks and claim the
+Sparkling Snow they carry.","Mischievous snowmen have overrun the
+stagnant land and a giant one leads them.
+Melt their ranks and claim the
+Sparkling Snow they carry."
+rom\quest\q50901001.arc|ui\00_message\quest_info\q50901001_00.gmd|q50901001_00_2071,制限時間内に巨大な雪だるまを討伐する,"Defeat the Giant Snowman
+within the time limit","Defeat the Giant Snowman
+within the time limit"
+rom\quest\q50901001.arc|ui\00_message\quest_info\q50901001_00.gmd|q50901001_00_2115,現れた雪だるまの妨害を排除する,Eliminate the interfering snowmen,Eliminate the interfering snowmen
+rom\quest\q50901001.arc|ui\00_message\quest_info\q50901001_00.gmd|q50901001_00_2133,雪だるまの群れを討伐する,Defeat the snowman horde,Defeat the snowman horde
+rom\quest\q50901001.arc|ui\00_message\examine_message\quest\quest_examine_q50901001.gmd|#0,雪の吹きだまりから雪だるまが現れる――,Snowmen emerge from the snowdrifts...,Snowmen emerge from the snowdrifts...
+rom\quest\q50901001.arc|ui\00_message\examine_message\quest\quest_examine_q50901001.gmd|#1,冷気が集い 巨大な雪だるまが力を増す――！,The cold gathers and the Giant Snowman grows!,The cold gathers and the Giant Snowman grows!
+rom\quest\q50901001.arc|ui\00_message\examine_message\quest\quest_examine_q50901001.gmd|#2,雪の吹きだまりから新たな雪だるまが現れる――,More snowmen emerge from the snowdrifts...,More snowmen emerge from the snowdrifts...
+rom\quest\q50901001.arc|ui\00_message\examine_message\quest\quest_examine_q50901001.gmd|#3,強力な雪だるまが現れる――！,Powerful snowmen are emerging!,Powerful snowmen are emerging!
+rom\quest\q50901002.arc|ui\00_message\quest_info\q50901002_00.gmd|q50901002_00_49,"聖夜の寒さで雪だるまたちが力を増した
+歴戦の覚者だけが巨大な雪だるまを倒し
+輝く雪の結晶を手にできる","The snowmen have grown stronger in the
+holy night cold. Only seasoned Arisen
+can topple the giant snowman and
+claim the Sparkling Snow.","The snowmen have grown stronger in the
+holy night cold. Only seasoned Arisen
+can topple the giant snowman and
+claim the Sparkling Snow."
+rom\quest\q50901002.arc|ui\00_message\quest_info\q50901002_00.gmd|q50901002_00_2071,制限時間内に巨大な雪だるまを討伐する,"Defeat the Giant Snowman
+within the time limit","Defeat the Giant Snowman
+within the time limit"
+rom\quest\q50901002.arc|ui\00_message\quest_info\q50901002_00.gmd|q50901002_00_2115,現れた雪だるまの妨害を排除する,Eliminate the interfering snowmen,Eliminate the interfering snowmen
+rom\quest\q50901002.arc|ui\00_message\quest_info\q50901002_00.gmd|q50901002_00_2133,雪だるまの群れを討伐する,Defeat the snowman horde,Defeat the snowman horde
+rom\quest\q50901002.arc|ui\00_message\examine_message\quest\quest_examine_q50901002.gmd|#0,雪の吹きだまりから雪だるまが現れる――,Snowmen emerge from the snowdrifts...,Snowmen emerge from the snowdrifts...
+rom\quest\q50901002.arc|ui\00_message\examine_message\quest\quest_examine_q50901002.gmd|#1,冷気が集い 巨大な雪だるまが力を増す――！,The cold gathers and the Giant Snowman grows!,The cold gathers and the Giant Snowman grows!
+rom\quest\q50901002.arc|ui\00_message\examine_message\quest\quest_examine_q50901002.gmd|#2,雪の吹きだまりから新たな雪だるまが現れる――,More snowmen emerge from the snowdrifts...,More snowmen emerge from the snowdrifts...
+rom\quest\q50901002.arc|ui\00_message\examine_message\quest\quest_examine_q50901002.gmd|#3,強力な雪だるまが現れる――！,Powerful snowmen are emerging!,Powerful snowmen are emerging!
+rom\quest\q50902001.arc|ui\00_message\quest_info\q50902001_00.gmd|q50902001_00_40,"Re:ゼロから始める異世界生活とのコラボ！
+地下墓場が再びうごめき出した
+亡者を退け、コラボ報酬を手に入れよ","A collaboration with Re:Zero!
+The catacombs stir once more.
+Fight through the dead and claim
+the collaboration rewards.","A collaboration with Re:Zero!
+The catacombs stir once more.
+Fight through the dead and claim
+the collaboration rewards."
+rom\quest\q50902001.arc|ui\00_message\quest_info\q50902001_00.gmd|q50902001_00_1699,制限時間内にダンジョンの奥に潜む敵を討伐する,"Defeat the enemy lurking inside the dungeon
+within the time limit","Defeat the enemy lurking inside the dungeon
+within the time limit"
+rom\quest\q50902001.arc|ui\00_message\quest_info\q50902001_00.gmd|q50902001_00_1700,扉を守る魔物を討伐する,Defeat the demons guarding the door,Defeat the demons guarding the door
+rom\quest\q50902001.arc|ui\00_message\quest_info\q50902001_00.gmd|q50902001_00_1701,亡者の主を討伐する,Defeat the Lord of the Dead,Defeat the Lord of the Dead
+rom\quest\q50902001.arc|ui\00_message\examine_message\quest\quest_examine_q50902001.gmd|#0,閉ざされていた道が開けた,A path that was closed is now open.,A path that was closed is now open.
+rom\quest\q50902001.arc|ui\00_message\examine_message\quest\quest_examine_q50902001.gmd|#1,《輸送番》の気配がする― 護衛隊を討伐して誘い出せ,"The Transport is nearby, 
+Defeat the escort team to lure it out.","The Transport is nearby, 
+Defeat the escort team to lure it out."
+rom\quest\q50902001.arc|ui\00_message\examine_message\quest\quest_examine_q50902001.gmd|#2,《輸送番》が出現！討伐でアイテムドロップ,Transport Guard found! Defeat it to get items!,Transport Guard found! Defeat it to get items!
+rom\quest\q50902001.arc|ui\00_message\examine_message\quest\quest_examine_q50902001.gmd|#3,シークレットボーナス！　残り時間《3分》追加！,"Secret Bonus! 
+3 minutes have been added to the remaining time","Secret Bonus! 
+3 minutes have been added to the remaining time"
+rom\quest\q50902001.arc|ui\00_message\examine_message\quest\quest_examine_q50902001.gmd|#4,目標達成！　アイテムを回収しよう,Objective Complete! Claim your items!,Objective Complete! Claim your items!
+rom\quest\q50902002.arc|ui\00_message\quest_info\q50902002_00.gmd|q50902002_00_43,"進撃の巨人とのコラボ！
+古き地に巨人たちがうろつく
+調査兵団のように戦い、報酬を手に入れよ","A collaboration with Attack on Titan!
+Giants roam the ancient grounds.
+Fight like the Survey Corps and
+earn Survey Corps Tokens.","A collaboration with Attack on Titan!
+Giants roam the ancient grounds.
+Fight like the Survey Corps and
+earn Survey Corps Tokens."
+rom\quest\q50902002.arc|ui\00_message\quest_info\q50902002_00.gmd|q50902002_00_1706,制限時間内に現れる敵を全滅する,Annihilate all enemies that appear within the time limit.,Annihilate all enemies that appear within the time limit.
+rom\quest\q50902002.arc|ui\00_message\quest_info\q50902002_00.gmd|q50902002_00_1707,最後の敵を討伐する,Defeat the final enemy,Defeat the final enemy
+rom\quest\q50902003.arc|ui\00_message\quest_info\q50902003_00.gmd|q50902003_00_46,"ペルソナとのコラボ！
+古都に魔物の群れが巣食っている
+心を盗み、怪盗カードを手に入れよ","A collaboration with Persona!
+Shadows have taken the ancient city.
+Steal their hearts and
+collect Thief Cards.","A collaboration with Persona!
+Shadows have taken the ancient city.
+Steal their hearts and
+collect Thief Cards."
+rom\quest\q50902003.arc|ui\00_message\quest_info\q50902003_00.gmd|q50902003_00_1724,制限時間内にモゴックを探し討伐する,Defeat Mogok within the time limit.,Defeat Mogok within the time limit.
+rom\quest\q50902003.arc|ui\00_message\quest_info\q50902003_00.gmd|q50902003_00_1725,第１守備隊を討伐する,Defeat the 1st Garrison,Defeat the 1st Garrison
+rom\quest\q50902003.arc|ui\00_message\quest_info\q50902003_00.gmd|q50902003_00_1726,第２守備隊を討伐する,Defeat the 2nd Garrison,Defeat the 2nd Garrison
+rom\quest\q50902003.arc|ui\00_message\quest_info\q50902003_00.gmd|q50902003_00_1727,第３守備隊を討伐する,Defeat the 3rd Garrison,Defeat the 3rd Garrison
+rom\quest\q50902003.arc|ui\00_message\quest_info\q50902003_00.gmd|q50902003_00_1728,第４守備隊を討伐する,Defeat the 4th Garrison,Defeat the 4th Garrison
+rom\quest\q50902003.arc|ui\00_message\quest_info\q50902003_00.gmd|q50902003_00_1729,第５守備隊を討伐する,Defeat the 5th Garrison,Defeat the 5th Garrison
+rom\quest\q50902003.arc|ui\00_message\quest_info\q50902003_00.gmd|q50902003_00_1730,第６守備隊を討伐する,Defeat the 6th Garrison,Defeat the 6th Garrison
+rom\quest\q50902003.arc|ui\00_message\quest_info\q50902003_00.gmd|q50902003_00_1731,発見したモゴック集団を倒す,Defeat Mogok and his unit,Defeat Mogok and his unit
+rom\quest\q50902003.arc|ui\00_message\quest_info\q50902003_00.gmd|q50902003_00_1778,最奥の魔物を討伐する,Defeat the demons further inside,Defeat the demons further inside
+rom\quest\q50902003.arc|ui\00_message\quest\q50902003.gmd|#0,"ほう――小憎らしい人間顔め！
+いきなり腹が立ったわ！","ほう――小憎らしい人間顔め！
+いきなり腹が立ったわ！","ほう――小憎らしい人間顔め！
+いきなり腹が立ったわ！"
+rom\quest\q50902003.arc|ui\00_message\quest\q50902003.gmd|#1,"指輪の力に惹かれてきたか――
+そう――おれもよ！","指輪の力に惹かれてきたか――
+そう――おれもよ！","指輪の力に惹かれてきたか――
+そう――おれもよ！"
+rom\quest\q50902003.arc|ui\00_message\quest\q50902003.gmd|#2,"指輪の力に惹かれてきたか――
+そう――おれもよ！","指輪の力に惹かれてきたか――
+そう――おれもよ！","指輪の力に惹かれてきたか――
+そう――おれもよ！"
+rom\quest\q50902003.arc|ui\00_message\quest\q50902003.gmd|#3,"邪魔はさせん！
+ここで殺してやるぞ！","邪魔はさせん！
+ここで殺してやるぞ！","邪魔はさせん！
+ここで殺してやるぞ！"
+rom\quest\q50902003.arc|ui\00_message\quest\q50902003.gmd|#4,貴様らなぞに――この俺が――,貴様らなぞに――この俺が――,貴様らなぞに――この俺が――
+rom\quest\q50902003.arc|ui\00_message\quest\q50902003.gmd|#5,口惜しいぞ――,口惜しいぞ――,口惜しいぞ――
+rom\quest\q50902003.arc|ui\00_message\examine_message\quest\quest_examine_q50902003.gmd|#0,新たな守備隊が配備された！,New Soldiers have been deployed!,New Soldiers have been deployed!
+rom\quest\q50902003.arc|ui\00_message\examine_message\quest\quest_examine_q50902003.gmd|#1,モゴック本隊が出現した！,Mogok's Main force has appeared!,Mogok's Main force has appeared!
+rom\quest\q50902003.arc|ui\00_message\examine_message\quest\quest_examine_q50902003.gmd|#2,どこかに強力な魔物が乱入したようだ―,A powerful monster has invaded the area...,A powerful monster has invaded the area...
+rom\quest\q50902003.arc|ui\00_message\examine_message\quest\quest_examine_q50902003.gmd|#3,宝石喰らいのエサが各地に出現した―,Gem Eater bait has appeared in various locations.,Gem Eater bait has appeared in various locations.
+rom\quest\q50902003.arc|ui\00_message\examine_message\quest\quest_examine_q50902003.gmd|#4,乱入者を発見！討伐でアイテムドロップ,Invader found! Defeat it to get items!,Invader found! Defeat it to get items!
+rom\quest\q50902003.arc|ui\00_message\examine_message\quest\quest_examine_q50902003.gmd|#5,目標達成！　アイテムを回収しよう,Objective Complete! Claim your items!,Objective Complete! Claim your items!
+rom\quest\q50902003.arc|ui\00_message\examine_message\quest\quest_examine_q50902003.gmd|#6,シークレットボーナス！　残り時間《3分》追加！,"Secret Bonus!
+3 minutes have been added to the remaining time.","Secret Bonus!
+3 minutes have been added to the remaining time."
+rom\quest\q50902003.arc|ui\00_message\examine_message\quest\quest_examine_q50902003.gmd|#7,最奥の魔物が目を覚ましたようだ――,A monster has awakened further inside...,A monster has awakened further inside...
+rom\quest\q50902005.arc|ui\00_message\quest_info\q50902005_00.gmd|q50902005_00_48,"オーバーロードとのコラボ！
+歪んだ礎からスカージが現れた
+討伐して純黒の玉を手に入れよ","A collaboration with Overlord!
+The Scourge rises from the corrupted
+foundation. Defeat it and claim
+Pure Black Jade.","A collaboration with Overlord!
+The Scourge rises from the corrupted
+foundation. Defeat it and claim
+Pure Black Jade."
+rom\quest\q50902005.arc|ui\00_message\quest_info\q50902005_00.gmd|q50902005_00_1979,制限時間内に強力な侵食魔を討伐する,Defeat the powerful infected within the time limit,Defeat the powerful infected within the time limit
+rom\quest\q50902005.arc|ui\00_message\quest_info\q50902005_00.gmd|q50902005_00_1983,敵集団を殲滅し仲間の元に戻る,"Destroy the enemy group
+and return to your comrades","Destroy the enemy group
+and return to your comrades"
+rom\quest\q50902005.arc|ui\00_message\examine_message\quest\quest_examine_q50902005.gmd|#0,スカージの力に礎が反応している――,The Portcrystal reacts to the Scourge's power...,The Portcrystal reacts to the Scourge's power...
+rom\quest\q50902006.arc|ui\00_message\quest_info\q50902006_00.gmd|q50902006_00_49,"モンスターハンターとのコラボ狩猟！
+白き竜力の化身が再び現れた
+討伐してコラボ報酬を手に入れよ","A hunt in collaboration with Monster Hunter!
+The pale incarnation of Dragon Force has
+returned. Defeat it and earn
+Authentication Orbs.","A hunt in collaboration with Monster Hunter!
+The pale incarnation of Dragon Force has
+returned. Defeat it and earn
+Authentication Orbs."
+rom\quest\q50902006.arc|ui\00_message\quest_info\q50902006_00.gmd|q50902006_00_2071,制限時間内に竜力の化身を討伐する,"Defeat the Incarnation of Dragon Force
+within the time limit","Defeat the Incarnation of Dragon Force
+within the time limit"
+rom\quest\q50902006.arc|ui\00_message\quest_info\q50902006_00.gmd|q50902006_00_2115,現れた敵の妨害を排除する,Eliminate the interfering enemy,Eliminate the interfering enemy
+rom\quest\q50902006.arc|ui\00_message\quest_info\q50902006_00.gmd|q50902006_00_2133,強力な戦徒を討伐する,Defeat the powerful myrmidons,Defeat the powerful myrmidons
+rom\quest\q50902006.arc|ui\00_message\examine_message\quest\quest_examine_q50902006.gmd|#0,淀みから戦徒が生み出される――,Foes emerge from the stagnation...,Foes emerge from the stagnation...
+rom\quest\q50902006.arc|ui\00_message\examine_message\quest\quest_examine_q50902006.gmd|#1,竜力が集い 新たな竜の姿となる――！,"Dragon Force gathers, creating a new Dragon!","Dragon Force gathers, creating a new Dragon!"
+rom\quest\q50902006.arc|ui\00_message\examine_message\quest\quest_examine_q50902006.gmd|#2,淀みから新たな戦徒が生み出される――,New foes emerge from the stagnation...,New foes emerge from the stagnation...
+rom\quest\q50902006.arc|ui\00_message\examine_message\quest\quest_examine_q50902006.gmd|#3,強力な戦徒が生み出される――！,Powerful foes are emerging!,Powerful foes are emerging!
+rom\quest\q50902007.arc|ui\00_message\quest_info\q50902007_00.gmd|q50902007_00_53,"ストリートファイターとのコラボ！
+時間内に甲竜を討伐し
+報酬のコスチュームを選べ","A collaboration with Street Fighter!
+Defeat the Wisened Tarasque before time
+runs out and choose your fighter
+costume as a reward.","A collaboration with Street Fighter!
+Defeat the Wisened Tarasque before time
+runs out and choose your fighter
+costume as a reward."
+rom\quest\q50902007.arc|ui\00_message\quest_info\q50902007_00.gmd|q50902007_00_2479,制限時間内に甲竜を討伐し《<SPOT 877>村》の安全を確保する,"Defeat the dragon within the time limit
+and secure the safety of 《 <SPOT 877> village》.","Defeat the dragon within the time limit
+and secure the safety of 《 <SPOT 877> village》."
+rom\quest\q50902007.arc|ui\00_message\quest_info\q50902007_00.gmd|q50902007_00_2482,覚者隊の仲間を援護し 魔物を討伐する,"Cover the Arisen Corps comrades
+and defeat the demons","Cover the Arisen Corps comrades
+and defeat the demons"
+rom\quest\q50902007.arc|ui\00_message\quest\q50902007.gmd|#0,いいか、村人が避難するまでの時間を稼ぐぞ,いいか、村人が避難するまでの時間を稼ぐぞ,いいか、村人が避難するまでの時間を稼ぐぞ
+rom\quest\q50902007.arc|ui\00_message\quest\q50902007.gmd|#1,リズは西、エリオットは東だ　俺は南を相手にする,リズは西、エリオットは東だ　俺は南を相手にする,リズは西、エリオットは東だ　俺は南を相手にする
+rom\quest\q50902007.arc|ui\00_message\quest\q50902007.gmd|#2,魔物が村に向かわないように、サクッと倒しちゃってね隊長！,魔物が村に向かわないように、サクッと倒しちゃってね隊長！,魔物が村に向かわないように、サクッと倒しちゃってね隊長！
+rom\quest\q50902007.arc|ui\00_message\quest\q50902007.gmd|#3,おぉ、助かったぜ,おぉ、助かったぜ,おぉ、助かったぜ
+rom\quest\q50902007.arc|ui\00_message\quest\q50902007.gmd|#4,これで少しは時間が稼げただろ！,これで少しは時間が稼げただろ！,これで少しは時間が稼げただろ！
+rom\quest\q50902007.arc|ui\00_message\quest\q50902007.gmd|#5,くそっ、この俺が手こずるとはな――,くそっ、この俺が手こずるとはな――,くそっ、この俺が手こずるとはな――
+rom\quest\q50902007.arc|ui\00_message\quest\q50902007.gmd|#6,チッ、魔物が村に向かいやがった！,チッ、魔物が村に向かいやがった！,チッ、魔物が村に向かいやがった！
+rom\quest\q50902007.arc|ui\00_message\quest\q50902007.gmd|#7,俺はアイツらを追う、あとは任せたぜ,俺はアイツらを追う、あとは任せたぜ,俺はアイツらを追う、あとは任せたぜ
+rom\quest\q50902007.arc|ui\00_message\quest\q50902007.gmd|#8,隊長ナイス！,隊長ナイス！,隊長ナイス！
+rom\quest\q50902007.arc|ui\00_message\quest\q50902007.gmd|#9,この調子で他の魔物も倒しちゃいましょ！,この調子で他の魔物も倒しちゃいましょ！,この調子で他の魔物も倒しちゃいましょ！
+rom\quest\q50902007.arc|ui\00_message\quest\q50902007.gmd|#10,ちょっと、数が多すぎるわよ！,ちょっと、数が多すぎるわよ！,ちょっと、数が多すぎるわよ！
+rom\quest\q50902007.arc|ui\00_message\quest\q50902007.gmd|#11,あぁもう！　魔物を逃がしちゃった,あぁもう！　魔物を逃がしちゃった,あぁもう！　魔物を逃がしちゃった
+rom\quest\q50902007.arc|ui\00_message\quest\q50902007.gmd|#12,わたしは村に向かって避難を急がせるわ！,わたしは村に向かって避難を急がせるわ！,わたしは村に向かって避難を急がせるわ！
+rom\quest\q50902007.arc|ui\00_message\quest\q50902007.gmd|#13,さすが隊長、見事な腕前です,さすが隊長、見事な腕前です,さすが隊長、見事な腕前です
+rom\quest\q50902007.arc|ui\00_message\quest\q50902007.gmd|#14,おかげで村人を避難させる時間に余裕ができました,おかげで村人を避難させる時間に余裕ができました,おかげで村人を避難させる時間に余裕ができました
+rom\quest\q50902007.arc|ui\00_message\quest\q50902007.gmd|#15,このままでは魔物を倒し切れない――,このままでは魔物を倒し切れない――,このままでは魔物を倒し切れない――
+rom\quest\q50902007.arc|ui\00_message\quest\q50902007.gmd|#16,マズいな、魔物が村に向かったみたいですね,マズいな、魔物が村に向かったみたいですね,マズいな、魔物が村に向かったみたいですね
+rom\quest\q50902007.arc|ui\00_message\quest\q50902007.gmd|#17,俺は村人を助けに向かいます！,俺は村人を助けに向かいます！,俺は村人を助けに向かいます！
+rom\quest\q50902007.arc|ui\00_message\examine_message\quest\quest_examine_q50902007.gmd|#0,凶暴な魔物を討伐した――,Ferocious monster defeated!,Ferocious monster defeated!
+rom\quest\q50902007.arc|ui\00_message\examine_message\quest\quest_examine_q50902007.gmd|#1,魔物が<SPOT 877>村に向かって走り去った――,The monster has fled toward <SPOT 877>Village.,The monster has fled toward <SPOT 877>Village.
+rom\quest\q50902007.arc|ui\00_message\examine_message\quest\quest_examine_q50902007.gmd|#2,村人避難の支援に成功――タイムボーナス獲得！,Villagers evacuated! Time Bonus acquired!,Villagers evacuated! Time Bonus acquired!
+rom\quest\q50902007.arc|ui\00_message\examine_message\quest\quest_examine_q50902007.gmd|#3,<NPC 501>が苦戦している――,<NPC 501> is struggling...,<NPC 501> is struggling...
+rom\quest\q50902007.arc|ui\00_message\examine_message\quest\quest_examine_q50902007.gmd|#4,<NPC 13>が苦戦している――,<NPC 13> is struggling...,<NPC 13> is struggling...
+rom\quest\q50902007.arc|ui\00_message\examine_message\quest\quest_examine_q50902007.gmd|#5,<NPC 21>が苦戦している――,<NPC 21> is struggling...,<NPC 21> is struggling...
+rom\quest\q50902007.arc|ui\00_message\examine_message\quest\quest_examine_q50902007.gmd|#6,加勢して撃退するとタイムボーナス,Assist in repelling it for a Time Bonus.,Assist in repelling it for a Time Bonus.
+rom\quest\q50902007.arc|ui\00_message\examine_message\quest\quest_examine_q50902007.gmd|#7,タイムボーナス獲得に失敗,Failed to obtain the Time Bonus.,Failed to obtain the Time Bonus.
+rom\quest\q50902010.arc|ui\00_message\quest_info\q50902010_00.gmd|q50902010_00_80,"パジャマでのコラボイベント！
+ズールが目覚めた
+討伐して報酬を手に入れよ","A cozy collaboration event!
+Zuhl has awakened. Defeat him in your
+finest sleepwear and claim
+the rewards.","A cozy collaboration event!
+Zuhl has awakened. Defeat him in your
+finest sleepwear and claim
+the rewards."
+rom\quest\q50902010.arc|ui\00_message\quest_info\q50902010_00.gmd|q50902010_00_3058,ズールを討伐せよ,Defeat Zuhl.,Defeat Zuhl.
+rom\quest\q50902010.arc|ui\00_message\quest\q50902010.gmd|#0,オマイラ――覚えとけよ！,オマイラ――覚えとけよ！,オマイラ――覚えとけよ！
+rom\quest\q50902010.arc|ui\00_message\quest\q50902010.gmd|#1,おいおい――調子にのるなって,おいおい――調子にのるなって,おいおい――調子にのるなって
+rom\quest\q50902010.arc|ui\00_message\quest\q50902010.gmd|#2,腐ってもやっぱり覚者か！？,腐ってもやっぱり覚者か！？,腐ってもやっぱり覚者か！？
+rom\quest\q60399001.arc|ui\00_message\quest_info\q60399001_00.gmd|q60399001_00_0,虚ろなる遺物,Relic of the Void,Relic of the Void
+rom\quest\q60399001.arc|ui\00_message\quest_info\q60399001_00.gmd|q60399001_00_1,"レスタニアに黒い結晶が現れた
+レントンは別の時間軸から来たものだと考えている","A black crystal has appeared in Lestania.
+Renton believes it comes from another timeline","A black crystal has appeared in Lestania.
+Renton believes it comes from another timeline"
+rom\quest\q60399001.arc|ui\00_message\quest_info\q60399001_00.gmd|q60399001_00_2,リムストーンからヴォイドレスタニアへ向かう,Travel to Void Lestania via a Rift Stone,Travel to Void Lestania via a Rift Stone
+rom\quest\q60399001.arc|ui\00_message\quest_info\q60399001_00.gmd|q60399001_00_3,ヴォイドレスタニアを探索する,Explore Void Lestania,Explore Void Lestania
+rom\quest\q60399001.arc|ui\00_message\quest_info\q60399001_00.gmd|q60399001_00_4,シャドウグリフィンを討伐する,Defeat the Shadow Griffin,Defeat the Shadow Griffin
+rom\quest\q60399001.arc|ui\00_message\quest_info\q60399001_00.gmd|q60399001_00_5,<STG 200>の<NPC 1029>に報告する,Report to <NPC 1029> in <STG 200>,Report to <NPC 1029> in <STG 200>
+rom\quest\q60399001.arc|ui\00_message\quest\q60399001.gmd|#0,"覚者……来てくれたか
+説明のつかないことが起きている","Arisen... good, you're here.
+Something has happened that I can't
+explain away.","Arisen... good, you're here.
+Something has happened that I can't
+explain away."
+rom\quest\q60399001.arc|ui\00_message\quest\q60399001.gmd|#1,"レスタニアに結晶が現れた
+夜のように黒く、周りの光を喰らう
+ヴォイドクリスタルだ","A crystal has appeared in Lestania.
+Black as night, and it devours
+the light around it. A Void Crystal.","A crystal has appeared in Lestania.
+Black as night, and it devours
+the light around it. A Void Crystal."
+rom\quest\q60399001.arc|ui\00_message\quest\q60399001.gmd|#2,"あれはこの世界のものじゃない
+別の時間軸……黒騎士がレスタニアを
+征服した世界から来たものだ","It doesn't belong to our world.
+It comes from another timeline...
+one where the Black Knight conquered Lestania.","It doesn't belong to our world.
+It comes from another timeline...
+one where the Black Knight conquered Lestania."
+rom\quest\q60399001.arc|ui\00_message\quest\q60399001.gmd|#3,"その時間軸には、もう黒騎士に
+立ち向かえる者は誰も残っていない
+オレたちはそこをヴォイドレスタニアと呼んでいる","In that timeline there was no one left
+to stand against him. That world is
+what we call Void Lestania.","In that timeline there was no one left
+to stand against him. That world is
+what we call Void Lestania."
+rom\quest\q60399001.arc|ui\00_message\quest\q60399001.gmd|#4,"結晶は二つの時間軸を繋ぐ裂け目だ
+放っておけば、こちらの世界も
+すべて呑み込まれてしまう","The crystal is a tear between both
+timelines. Left alone, it will swallow
+everything here as well.","The crystal is a tear between both
+timelines. Left alone, it will swallow
+everything here as well."
+rom\quest\q60399001.arc|ui\00_message\quest\q60399001.gmd|#5,"リムストーンをあの地に繋いでおいた
+ヴォイドレスタニアへ行き、何が起きたのか
+結晶に力を与えているものを探ってくれ","I've attuned the Rift Stones to that land.
+Go to Void Lestania, see what has become
+of it, and find what feeds the crystal.","I've attuned the Rift Stones to that land.
+Go to Void Lestania, see what has become
+of it, and find what feeds the crystal."
+rom\quest\q60399001.arc|ui\00_message\quest\q60399001.gmd|#6,"無事に戻ったか……シャドウグリフィンと
+戦っただと？　虚無の爪は思っていたより
+深くこの世界に食い込んでいるようだ","You made it back... and you faced
+a Shadow Griffin? Then the Void has its
+claws deeper in this world than I feared.","You made it back... and you faced
+a Shadow Griffin? Then the Void has its
+claws deeper in this world than I feared."
+rom\quest\q60399001.arc|ui\00_message\quest\q60399001.gmd|#7,"あちらの魔物は結晶と結びついている
+こちらの時間軸で鍛えた武器では
+太刀打ちできん","The beasts over there are bound to the
+crystal. Steel forged in our timeline
+won't be enough against them.","The beasts over there are bound to the
+crystal. Steel forged in our timeline
+won't be enough against them."
+rom\quest\q60399001.arc|ui\00_message\quest\q60399001.gmd|#8,"受け取れ　お前が持ち帰ったもので鍛えた
+レリックウェポンだ
+使い手と共に成長していく","Take this. A Relic Weapon, forged from what
+you brought back. It grows together
+with the one who wields it.","Take this. A Relic Weapon, forged from what
+you brought back. It grows together
+with the one who wields it."
+rom\quest\q60399001.arc|ui\00_message\quest\q60399001.gmd|#9,"ヴォイドクリスタルで鍛えれば
+あの時間軸でもお前の力になるはずだ
+これはまだ始まりに過ぎないぞ、覚者","Temper it with Void Crystals and it will
+carry you through that timeline.
+This was only the beginning, Arisen.","Temper it with Void Crystals and it will
+carry you through that timeline.
+This was only the beginning, Arisen."
+rom\quest\q60399001.arc|ui\00_message\quest\q60399001.gmd|#10,"ヴォイドレスタニアはリムストーンの先だ
+結晶に力を与えているものを突き止めろ
+……必ず生きて戻れよ","Void Lestania lies beyond the Rift Stones.
+Find out what feeds the crystal...
+and come back alive.","Void Lestania lies beyond the Rift Stones.
+Find out what feeds the crystal...
+and come back alive."
+rom\quest\q60399003.arc|ui\00_message\quest_info\q60399003_00.gmd|q60399003_00_0,再誕の迷宮,The Maze Reborn,The Maze Reborn
+rom\quest\q60399003.arc|ui\00_message\quest_info\q60399003_00.gmd|q60399003_00_1,"オフィーリアが黒呪の迷宮について
+話があるようだ","Ophelia has news about
+the Bitterblack Maze","Ophelia has news about
+the Bitterblack Maze"
+rom\quest\q60399003.arc|ui\00_message\quest_info\q60399003_00.gmd|q60399003_00_2,<NPC 4702>の説明を聞く,Listen to <NPC 4702>'s explanation,Listen to <NPC 4702>'s explanation
+rom\quest\q60399003.arc|ui\00_message\quest\q60399003.gmd|#0,"覚者様、お聞きになりましたか？
+黒呪の迷宮が再び目覚めたのです
+もう、かつての迷宮ではありません","Arisen, have you heard? The Bitterblack
+Maze has awakened once more. It is no
+longer the labyrinth you once knew.","Arisen, have you heard? The Bitterblack
+Maze has awakened once more. It is no
+longer the labyrinth you once knew."
+rom\quest\q60399003.arc|ui\00_message\quest\q60399003.gmd|#1,"足を踏み入れるたびに回廊が姿を変え
+同じ旅は二度とありません
+私たちは《黒呪の迷宮 3.0》と呼んでいます","Its halls shift every time someone enters.
+No two journeys are ever the same.
+We call it Bitterblack Maze 3.0.","Its halls shift every time someone enters.
+No two journeys are ever the same.
+We call it Bitterblack Maze 3.0."
+rom\quest\q60399003.arc|ui\00_message\quest\q60399003.gmd|#2,"中へ入る前に
+私が知っていることをお伝えしますね","Before you set foot inside,
+listen to what I have learned about it.","Before you set foot inside,
+listen to what I have learned about it."
+rom\quest\q60399003.arc|ui\00_message\quest\q60399003.gmd|#3,"黒呪の迷宮にいる案内人<NPC 715>か
+<NPC 717>に話しかけて
+《黒呪の迷宮 3.0》を選んでください","Speak to the guides <NPC 715> or <NPC 717>
+in the Bitterblack Maze and choose
+""Bitterblack Maze 3.0"".","Speak to the guides <NPC 715> or <NPC 717>
+in the Bitterblack Maze and choose
+""Bitterblack Maze 3.0""."
+rom\quest\q60399003.arc|ui\00_message\quest\q60399003.gmd|#4,"お一人でも、最大8人でも挑めます
+ポーンも一緒に連れて行けますよ","You may go alone or with up to 8
+companions. Your pawns may come with you.","You may go alone or with up to 8
+companions. Your pawns may come with you."
+rom\quest\q60399003.arc|ui\00_message\quest\q60399003.gmd|#5,"旅は全6層
+ランダムに選ばれる5つのダンジョンと
+最強の敵が待つ最後の闘技場です","A journey has 6 floors: 5 dungeons
+chosen at random, and a final arena
+where the strongest foe awaits.","A journey has 6 floors: 5 dungeons
+chosen at random, and a final arena
+where the strongest foe awaits."
+rom\quest\q60399003.arc|ui\00_message\quest\q60399003.gmd|#6,"各層の主を倒すと先へ進めます
+倒した後の45秒間で
+地面に落ちた戦利品を拾ってください","On each floor you must defeat its master
+to move on. Once it falls, you have
+45 seconds to gather what lies on the ground.","On each floor you must defeat its master
+to move on. Once it falls, you have
+45 seconds to gather what lies on the ground."
+rom\quest\q60399003.arc|ui\00_message\quest\q60399003.gmd|#7,"その後、次の層の前に
+リムストーンの間で休めます
+ただし、扉は封じられています","Then you rest in a Rift Stone chamber
+before the next floor. But beware:
+the doors are sealed.","Then you rest in a Rift Stone chamber
+before the next floor. But beware:
+the doors are sealed."
+rom\quest\q60399003.arc|ui\00_message\quest\q60399003.gmd|#8,"扉から外へ出てしまうと
+その旅はそこで終わりです","Leave a floor through a door,
+and your journey is over.","Leave a floor through a door,
+and your journey is over."
+rom\quest\q60399003.arc|ui\00_message\quest\q60399003.gmd|#9,"敵は層を進むごとに強くなり
+あなたの装備に合わせて
+力を変えてきます","The enemies grow stronger with every floor,
+and they measure themselves against
+your equipment.","The enemies grow stronger with every floor,
+and they measure themselves against
+your equipment."
+rom\quest\q60399003.arc|ui\00_message\quest\q60399003.gmd|#10,"宝箱や採取場所、魔物そのものが
+装備を落とします
+進行は保存されるので、いつでも再開できます","Chests, gathering spots and the monsters
+themselves hold equipment. Your progress
+is kept, so you can always resume.","Chests, gathering spots and the monsters
+themselves hold equipment. Your progress
+is kept, so you can always resume."
+rom\quest\q60399003.arc|ui\00_message\quest\q60399003.gmd|#11,"最後まで辿り着くと、層ごとの竜の印と
+封印された箱が手に入ります
+黒呪のディードボックス、最果てのディードボックス……","Reach the end and you receive Dragon Marks
+for every floor, along with sealed boxes:
+the Deed Box, the Chest of the Farthest End...","Reach the end and you receive Dragon Marks
+for every floor, along with sealed boxes:
+the Deed Box, the Chest of the Farthest End..."
+rom\quest\q60399003.arc|ui\00_message\quest\q60399003.gmd|#12,"……そして黒呪のリングボックスです
+黒呪の迷宮の交換所で
+鑑定してもらってください","...and the Bitterblack Ring Chest.
+Have them appraised at the Bitterblack
+Maze exchange.","...and the Bitterblack Ring Chest.
+Have them appraised at the Bitterblack
+Maze exchange."
+rom\quest\q60399003.arc|ui\00_message\quest\q60399003.gmd|#13,"旅が終わったら、次に挑む前に
+案内人に迷宮のリセットを頼んでください
+迷宮はあなたに開かれました　ご武運を！","When your journey is over, ask the guide
+to reset the maze before you set out again.
+The maze is open to you now. Good luck!","When your journey is over, ask the guide
+to reset the maze before you set out again.
+The maze is open to you now. Good luck!"
+rom\quest\q60399004.arc|ui\00_message\quest_info\q60399004_00.gmd|q60399004_00_0,新たな装い,A New Look,A New Look
+rom\quest\q60399004.arc|ui\00_message\quest_info\q60399004_00.gmd|q60399004_00_1,"レントンが集めた装備の見た目を
+貸してくれるようだ","Renton offers to lend you the appearance
+of equipment you have collected","Renton offers to lend you the appearance
+of equipment you have collected"
+rom\quest\q60399004.arc|ui\00_message\quest_info\q60399004_00.gmd|q60399004_00_2,"<NPC 1029>の見た目コレクションで
+見た目装備を1つ身に着ける","Wear a piece in a dress slot via Transmog
+at <NPC 1029>","Wear a piece in a dress slot via Transmog
+at <NPC 1029>"
+rom\quest\q60399004.arc|ui\00_message\quest_info\q60399004_00.gmd|q60399004_00_3,<STG 200>の<NPC 1029>に報告する,Report to <NPC 1029> in <STG 200>,Report to <NPC 1029> in <STG 200>
+rom\quest\q60399004.arc|ui\00_message\quest\q60399004.gmd|#0,"覚者、旅の中でずいぶん多くの装備を
+集めてきたようだな","Arisen, you've gathered quite a lot of
+equipment on your journey, haven't you?","Arisen, you've gathered quite a lot of
+equipment on your journey, haven't you?"
+rom\quest\q60399004.arc|ui\00_message\quest\q60399004.gmd|#1,"お前が手にした防具や武器は
+すべて記録されている
+お前のどのキャラクターのものでもな","Every piece of armor and every weapon
+you have ever owned is remembered...
+by any of your characters.","Every piece of armor and every weapon
+you have ever owned is remembered...
+by any of your characters."
+rom\quest\q60399004.arc|ui\00_message\quest\q60399004.gmd|#2,"その見た目を貸してやれる
+オレのメニューから《見た目コレクション》を選べ
+見た目装備の枠にそのまま入る　無料だ","I can lend you their appearance. Choose
+""Transmog"" from my menu and pick a piece.
+It goes straight into your dress slot, free.","I can lend you their appearance. Choose
+""Transmog"" from my menu and pick a piece.
+It goes straight into your dress slot, free."
+rom\quest\q60399004.arc|ui\00_message\quest\q60399004.gmd|#3,"試しに1つ身に着けてみろ
+それからオレのところに戻ってこい","Give it a try. Wear one piece through
+Transmog, then come back to me.","Give it a try. Wear one piece through
+Transmog, then come back to me."
+rom\quest\q60399004.arc|ui\00_message\quest\q60399004.gmd|#4,"似合っているじゃないか！
+だが、それは借り物だ
+外したり替えたりすると消えるぞ","That suits you! But remember, the piece
+is only on loan. Take it off or swap it,
+and it disappears again.","That suits you! But remember, the piece
+is only on loan. Take it off or swap it,
+and it disappears again."
+rom\quest\q60399004.arc|ui\00_message\quest\q60399004.gmd|#5,"売ることも、渡すことも、預けることもできん
+お前自身の装備には一切手を付けない","It can't be sold, traded or stored.
+Your own equipment is never touched.","It can't be sold, traded or stored.
+Your own equipment is never touched."
+rom\quest\q60399004.arc|ui\00_message\quest\q60399004.gmd|#6,"表示されるのは今の職業で
+身に着けられるものだけだ
+武器は別のカテゴリで、自分の職業のものだけだ","My collection only shows what fits your
+current vocation. Weapons have their own
+category, for your vocation only.","My collection only shows what fits your
+current vocation. Weapons have their own
+category, for your vocation only."
+rom\quest\q60399004.arc|ui\00_message\quest\q60399004.gmd|#7,"数が多いと、部位ごとに分けて表示される
+見た目を変えたくなったら
+いつでも来い","If you own many pieces, the menu splits
+them by slot. Come by whenever you
+want a new look.","If you own many pieces, the menu splits
+them by slot. Come by whenever you
+want a new look."
+rom\quest\q60399004.arc|ui\00_message\quest\q60399004.gmd|#8,"オレのメニューから《見た目コレクション》を選んで
+1つ身に着けてみろ","Choose ""Transmog"" from my menu
+and try on a piece.","Choose ""Transmog"" from my menu
+and try on a piece."
+rom\quest\q60399005.arc|ui\00_message\quest_info\q60399005_00.gmd|q60399005_00_0,限界の先へ,Beyond the Limit,Beyond the Limit
+rom\quest\q60399005.arc|ui\00_message\quest_info\q60399005_00.gmd|q60399005_00_1,"レントンがレベル95の先にある
+力について話があるようだ","Renton has something to say about
+strength beyond level 95","Renton has something to say about
+strength beyond level 95"
+rom\quest\q60399005.arc|ui\00_message\quest_info\q60399005_00.gmd|q60399005_00_2,マスターランク2に到達する,Reach Master Rank 2,Reach Master Rank 2
+rom\quest\q60399005.arc|ui\00_message\quest_info\q60399005_00.gmd|q60399005_00_3,<STG 200>の<NPC 1029>に報告する,Report to <NPC 1029> in <STG 200>,Report to <NPC 1029> in <STG 200>
+rom\quest\q60399005.arc|ui\00_message\quest\q60399005.gmd|#0,"職業を極めたな、覚者
+だが、道はそこで終わりじゃない","You've reached the peak of your vocation,
+Arisen. But that isn't the end of the road.","You've reached the peak of your vocation,
+Arisen. But that isn't the end of the road."
+rom\quest\q60399005.arc|ui\00_message\quest\q60399005.gmd|#1,"レベル95からは、敵を倒すと
+マスター経験値が手に入る
+それでマスターランクが上がっていく","From level 95 on, defeating enemies grants
+you Master Experience. It raises your
+Master Rank.","From level 95 on, defeating enemies grants
+you Master Experience. It raises your
+Master Rank."
+rom\quest\q60399005.arc|ui\00_message\quest\q60399005.gmd|#2,"マスターランクはすべての職業で共通だ
+最大でランク100まで上がる
+ランクが上がるたびにマスターポイントを得る","Your Master Rank is shared by all of your
+vocations, up to rank 100. Each new rank
+grants you a Master Point.","Your Master Rank is shared by all of your
+vocations, up to rank 100. Each new rank
+grants you a Master Point."
+rom\quest\q60399005.arc|ui\00_message\quest\q60399005.gmd|#3,"まずは最初のポイントを手に入れてこい
+マスターランク2になったら
+オレのところに戻ってこい","Go and earn your first point.
+Reach Master Rank 2, then come back to me.","Go and earn your first point.
+Reach Master Rank 2, then come back to me."
+rom\quest\q60399005.arc|ui\00_message\quest\q60399005.gmd|#4,"マスターランク2か
+最初のマスターポイントを手に入れたな","Master Rank 2. You've earned
+your first Master Point.","Master Rank 2. You've earned
+your first Master Point."
+rom\quest\q60399005.arc|ui\00_message\quest\q60399005.gmd|#5,"オレのメニューの《マスターパーク》で使える
+ステータス：体力かスタミナ+100
+物攻・物防・魔攻・魔防+1","Choose ""Master Perks"" from my menu to spend
+it. Status perks: HP or Stamina +100, or
+Strength, Defense, Magick, Magick Defense +1.","Choose ""Master Perks"" from my menu to spend
+it. Status perks: HP or Stamina +100, or
+Strength, Defense, Magick, Magick Defense +1."
+rom\quest\q60399005.arc|ui\00_message\quest\q60399005.gmd|#6,"獲得量アップ：経験値、ゴールド、BO、HO
+プレイポイントの獲得量がそれぞれ+1％だ","Rate perks raise the Experience, Gold,
+Blood Orbs, High Orbs or Play Points
+you earn by 1 percent each.","Rate perks raise the Experience, Gold,
+Blood Orbs, High Orbs or Play Points
+you earn by 1 percent each."
+rom\quest\q60399005.arc|ui\00_message\quest\q60399005.gmd|#7,"パークはすべての職業で有効だ
+やり直したいときは
+5000プレイポイントで全部リセットできる","Your perks work on every vocation.
+If you want to start over, a full reset
+costs 5000 Play Points.","Your perks work on every vocation.
+If you want to start over, a full reset
+costs 5000 Play Points."
+rom\quest\q60399005.arc|ui\00_message\quest\q60399005.gmd|#8,"マスターランク2になったら
+オレのところに戻ってこい","Reach Master Rank 2
+and come back to me.","Reach Master Rank 2
+and come back to me."
+rom\tguide\tutorial_guide_447.arc|ui\00_message\tutorial_guide\steps\tutorial_guide_step447.gmd|TUTORIAL_STEP_1200,"<COL ffdc78>《黒呪の迷宮 3.0》</COL>は
+黒呪の迷宮の新しい挑戦方法です
+黒呪の迷宮の案内人に話しかけ
+《黒呪の迷宮 3.0》を選んでください
+ポーンを含め<COL ffdc78>最大8人</COL>で挑戦できます","<COL ffdc78>Bitterblack Maze 3.0</COL> is a new way to
+challenge the Bitterblack Maze.
+Speak to the guides Lyka or Lucien in the
+Bitterblack Maze and choose
+""Bitterblack Maze 3.0"".
+Up to <COL ffdc78>8 players</COL> can enter together,
+pawns included.","<COL ffdc78>Bitterblack Maze 3.0</COL> is a new way to
+challenge the Bitterblack Maze.
+Speak to the guides Lyka or Lucien in the
+Bitterblack Maze and choose
+""Bitterblack Maze 3.0"".
+Up to <COL ffdc78>8 players</COL> can enter together,
+pawns included."
+rom\tguide\tutorial_guide_447.arc|ui\00_message\tutorial_guide\steps\tutorial_guide_step447.gmd|TUTORIAL_STEP_1201,"1回の旅は<COL ffdc78>全6層</COL>です
+ランダムに選ばれる5つのダンジョンと
+最後の闘技場で構成されています
+各層の主を倒すと先へ進めます
+倒した後<COL ffdc78>45秒間</COL>、地面の戦利品を拾えます
+その後リムストーンの間で休めます","A journey consists of <COL ffdc78>6 floors</COL>:
+5 dungeons chosen at random and a final arena.
+Defeat the master of each floor to move on.
+After it falls, you have <COL ffdc78>45 seconds</COL> to
+collect the loot on the ground, then you rest
+in a Rift Stone chamber.","A journey consists of <COL ffdc78>6 floors</COL>:
+5 dungeons chosen at random and a final arena.
+Defeat the master of each floor to move on.
+After it falls, you have <COL ffdc78>45 seconds</COL> to
+collect the loot on the ground, then you rest
+in a Rift Stone chamber."
+rom\tguide\tutorial_guide_447.arc|ui\00_message\tutorial_guide\steps\tutorial_guide_step447.gmd|TUTORIAL_STEP_1202,"<COL ffdc78>扉は封じられています</COL>
+扉から外へ出ると旅は終了します
+敵は層を進むごとに強くなり
+あなたの装備に合わせて変化します
+進行は保存されます
+案内人に話しかけると再開できます","<COL ffdc78>The doors are sealed.</COL>
+Leaving a floor through a door ends
+your journey.
+Enemies grow stronger with each floor and
+adapt to your equipment.
+Your progress is saved. Speak to the guide
+to resume a journey.","<COL ffdc78>The doors are sealed.</COL>
+Leaving a floor through a door ends
+your journey.
+Enemies grow stronger with each floor and
+adapt to your equipment.
+Your progress is saved. Speak to the guide
+to resume a journey."
+rom\tguide\tutorial_guide_447.arc|ui\00_message\tutorial_guide\steps\tutorial_guide_step447.gmd|TUTORIAL_STEP_1203,"最後まで辿り着くと、層ごとの<COL ffdc78>竜の印</COL>と
+<COL 78f5ff>黒呪のディードボックス</COL>
+<COL 78f5ff>最果てのディードボックス</COL>
+<COL 78f5ff>黒呪のリングボックス</COL>を入手できます
+交換所で鑑定してもらいましょう
+次の旅の前に、案内人で
+迷宮をリセットしてください","When you reach the end, you receive
+<COL ffdc78>Dragon Marks</COL> for every floor and the boxes
+<COL 78f5ff>Bitterblack Deed Box</COL>,
+<COL 78f5ff>Bitterblack Chest of the Farthest End</COL> and
+<COL 78f5ff>Bitterblack Ring Chest</COL>.
+Have them appraised at the exchange.
+Reset the maze at the guide before
+your next journey.","When you reach the end, you receive
+<COL ffdc78>Dragon Marks</COL> for every floor and the boxes
+<COL 78f5ff>Bitterblack Deed Box</COL>,
+<COL 78f5ff>Bitterblack Chest of the Farthest End</COL> and
+<COL 78f5ff>Bitterblack Ring Chest</COL>.
+Have them appraised at the exchange.
+Reset the maze at the guide before
+your next journey."
+rom\tguide\tutorial_guide_448.arc|ui\00_message\tutorial_guide\steps\tutorial_guide_step448.gmd|TUTORIAL_STEP_1210,"<COL ffdc78>《レリックウェポン》</COL>は
+虚無の力で鍛えられた武器です
+黒騎士がレスタニアを征服した
+別の時間軸から来たものです
+職業ごとに専用のレリックウェポンがあります","<COL ffdc78>Relic Weapons</COL> are weapons forged with
+the power of the Void.
+They come from another timeline,
+where the Black Knight conquered Lestania.
+Each vocation has its own Relic Weapon.","<COL ffdc78>Relic Weapons</COL> are weapons forged with
+the power of the Void.
+They come from another timeline,
+where the Black Knight conquered Lestania.
+Each vocation has its own Relic Weapon."
+rom\tguide\tutorial_guide_448.arc|ui\00_message\tutorial_guide\steps\tutorial_guide_step448.gmd|TUTORIAL_STEP_1211,"レリックウェポンは<COL ffdc78>使い手と共に成長</COL>します
+レリックウェポンごとに
+個別のレベルとステータスを持ち
+自分好みに育てることができます","A Relic Weapon <COL ffdc78>grows together with
+its wielder</COL>.
+Every Relic Weapon keeps its own level
+and its own stats, so each one can be
+shaped the way you want.","A Relic Weapon <COL ffdc78>grows together with
+its wielder</COL>.
+Every Relic Weapon keeps its own level
+and its own stats, so each one can be
+shaped the way you want."
+rom\tguide\tutorial_guide_449.arc|ui\00_message\tutorial_guide\steps\tutorial_guide_step449.gmd|TUTORIAL_STEP_1220,"<COL ffdc78>《見た目コレクション》</COL>では集めた装備の
+見た目を身に着けることができます
+あなたのキャラクターが手にした
+すべての防具と武器がコレクションに入ります
+レントンのメニューで<COL ffdc78>《見た目コレクション》</COL>を
+選んでください","<COL ffdc78>Transmog</COL> lets you wear the appearance
+of equipment you have collected.
+Every piece of armor and every weapon any
+of your characters has ever owned is
+added to your collection.
+Choose <COL ffdc78>""Transmog""</COL> from Renton's menu.","<COL ffdc78>Transmog</COL> lets you wear the appearance
+of equipment you have collected.
+Every piece of armor and every weapon any
+of your characters has ever owned is
+added to your collection.
+Choose <COL ffdc78>""Transmog""</COL> from Renton's menu."
+rom\tguide\tutorial_guide_449.arc|ui\00_message\tutorial_guide\steps\tutorial_guide_step449.gmd|TUTORIAL_STEP_1221,"選ぶのは<COL ffdc78>無料</COL>です　選んだ装備は
+<COL ffdc78>借り物</COL>として見た目装備の枠に入ります
+外したり替えたりすると消えます
+売却・譲渡・預けることはできません
+あなた自身の装備には影響しません","Picking a piece is <COL ffdc78>free</COL>. It goes straight
+into your dress slot as a <COL ffdc78>loan</COL>.
+If you take it off or swap it,
+the loaned piece disappears.
+It cannot be sold, traded or stored.
+Your own equipment is never touched.","Picking a piece is <COL ffdc78>free</COL>. It goes straight
+into your dress slot as a <COL ffdc78>loan</COL>.
+If you take it off or swap it,
+the loaned piece disappears.
+It cannot be sold, traded or stored.
+Your own equipment is never touched."
+rom\tguide\tutorial_guide_449.arc|ui\00_message\tutorial_guide\steps\tutorial_guide_step449.gmd|TUTORIAL_STEP_1222,"表示されるのは今の<COL ffdc78>職業</COL>と<COL ffdc78>性別</COL>で
+身に着けられるものだけです
+<COL ffdc78>武器</COL>は別のカテゴリで
+今の職業で使える武器だけが表示されます
+数が多いときは部位ごと・ページごとに
+分かれて表示されます","The collection only shows what fits your
+current <COL ffdc78>vocation</COL> and <COL ffdc78>gender</COL>.
+<COL ffdc78>Weapons</COL> have their own category and
+only show weapons your vocation can wield.
+With many pieces, the menu is split
+by slot and into pages.","The collection only shows what fits your
+current <COL ffdc78>vocation</COL> and <COL ffdc78>gender</COL>.
+<COL ffdc78>Weapons</COL> have their own category and
+only show weapons your vocation can wield.
+With many pieces, the menu is split
+by slot and into pages."
+rom\tguide\tutorial_guide_450.arc|ui\00_message\tutorial_guide\steps\tutorial_guide_step450.gmd|TUTORIAL_STEP_1230,"<COL ffdc78>レベル95</COL>からは敵を倒すと
+<COL ffdc78>マスター経験値</COL>が手に入り
+<COL ffdc78>マスターランク</COL>（MR）が上がります
+マスターランクは<COL ffdc78>すべての職業で共通</COL>で
+<COL ffdc78>MR100</COL>まで上がります","From <COL ffdc78>level 95</COL> on, defeating enemies grants
+<COL ffdc78>Master Experience</COL>, which raises your
+<COL ffdc78>Master Rank</COL> (MR).
+Your Master Rank is <COL ffdc78>shared by all
+vocations</COL> and goes up to <COL ffdc78>MR 100</COL>.","From <COL ffdc78>level 95</COL> on, defeating enemies grants
+<COL ffdc78>Master Experience</COL>, which raises your
+<COL ffdc78>Master Rank</COL> (MR).
+Your Master Rank is <COL ffdc78>shared by all
+vocations</COL> and goes up to <COL ffdc78>MR 100</COL>."
+rom\tguide\tutorial_guide_450.arc|ui\00_message\tutorial_guide\steps\tutorial_guide_step450.gmd|TUTORIAL_STEP_1231,"ランクが上がるたびに<COL ffdc78>マスターポイント</COL>を
+1つ得ます　レントンのメニューの
+<COL ffdc78>《マスターパーク》</COL>で使えます
+ステータス：体力かスタミナ+100
+物攻・物防・魔攻・魔防+1（1ポイントごと）","Each new rank grants a <COL ffdc78>Master Point</COL>.
+Spend points under <COL ffdc78>""Master Perks""</COL>
+in Renton's menu.
+Status perks: HP or Stamina +100,
+Strength, Defense, Magick or
+Magick Defense +1 per point.","Each new rank grants a <COL ffdc78>Master Point</COL>.
+Spend points under <COL ffdc78>""Master Perks""</COL>
+in Renton's menu.
+Status perks: HP or Stamina +100,
+Strength, Defense, Magick or
+Magick Defense +1 per point."
+rom\tguide\tutorial_guide_450.arc|ui\00_message\tutorial_guide\steps\tutorial_guide_step450.gmd|TUTORIAL_STEP_1232,"獲得量アップ：経験値、ゴールド、BO、HO
+プレイポイント+1％（1ポイントごと）
+パークはすべての職業で有効です
+すべてのポイントのリセットには
+現在の職業の<COL ffdc78>5000プレイポイント</COL>が必要です","Rate perks: Experience, Gold, Blood Orbs,
+High Orbs or Play Points +1 percent per point.
+Perks work on every vocation.
+A full reset of all points costs
+<COL ffdc78>5000 Play Points</COL> of the active vocation.","Rate perks: Experience, Gold, Blood Orbs,
+High Orbs or Play Points +1 percent per point.
+Perks work on every vocation.
+A full reset of all points costs
+<COL ffdc78>5000 Play Points</COL> of the active vocation."
+rom\ui\uGUIJobEmblem.arc|ui\00_message\ui\job_emblem.gmd|job_emblem_reset,リセット,Reset,Reset
+rom\ui\uGUIJobEmblem.arc|ui\00_message\ui\job_emblem.gmd|job_emblem_title,Job Emblem,Vocation Emblem,Vocation Emblem
+rom\ui\uGUIJobEmblem.arc|ui\00_message\ui\job_emblem.gmd|job_emblem_sub_title,ジョブエンブレムメニュー,Vocation Emblem,Vocation Emblem
+rom\ui\uGUIJobEmblem.arc|ui\00_message\ui\job_emblem.gmd|job_emblem_header_base,ベース,Base,Base
+rom\ui\uGUIJobEmblem.arc|ui\00_message\ui\job_emblem.gmd|job_emblem_header_status,ステータス,Status,Status
+rom\ui\uGUIJobEmblem.arc|ui\00_message\ui\job_emblem.gmd|job_emblem_not_have_emblem,"対象アイテムを装備していない
+またはアイテムバッグ、保管ボックスにないため
+設定できません","Can't set because the target item is not equipped
+or it is not in the item bag or storage box.","Can't set because the target item is not equipped
+or it is not in the item bag or storage box."
+rom\ui\uGUIJobEmblem.arc|ui\00_message\ui\job_emblem.gmd|job_emblem_point_name,EMBLEM POINTS,EMBLEM POINTS,EMBLEM POINTS
+rom\ui\uGUIJobEmblem.arc|ui\00_message\ui\job_emblem.gmd|job_emblem_update_param,割り振る,Assign,Assign
+rom\ui\uGUIJobEmblem.arc|ui\00_message\ui\job_emblem.gmd|job_emblem_err_level_max,これ以上レベルアップできません,Can't level up any more than this,Can't level up any more than this
+rom\ui\uGUIJobEmblem.arc|ui\00_message\ui\job_emblem.gmd|job_emblem_err_pp_shortage,所持<UNIT PP>が不足しています,You do not have enough <UNIT PP>.,You do not have enough <UNIT PP>.
+rom\ui\uGUIJobEmblem.arc|ui\00_message\ui\job_emblem.gmd|job_emblem_confirm_level_up,"レベルアップします。よろしいですか？
+　消費プレイポイント：<VAL PP>
+　獲得エンブレムポイント：<VAL EP>","Are you ready to level up?
+Consumed Play Points: <VAL PP>
+Acquired Emblem Points: <VAL EP>","Are you ready to level up?
+Consumed Play Points: <VAL PP>
+Acquired Emblem Points: <VAL EP>"
+rom\ui\uGUIJobEmblem.arc|ui\00_message\ui\job_emblem.gmd|job_emblem_crest_open_lv,エンブレム<UNIT LV><VAL>で拡張可能,Expansion at Emblem <UNIT LV><VAL>,Expansion at Emblem <UNIT LV><VAL>
+rom\ui\uGUIJobEmblem.arc|ui\00_message\ui\job_emblem.gmd|job_emblem_empty,空き,Empty,Empty
+rom\ui\uGUIJobEmblem.arc|ui\00_message\ui\job_emblem.gmd|job_emblem_confirm_update_param,現在のポイント割り振りを適用しますか？,Apply the current point allocation?,Apply the current point allocation?
+rom\ui\uGUIJobEmblem.arc|ui\00_message\ui\job_emblem.gmd|job_emblem_notice_update_param,ポイント割り振りを適用しました,Point allocation applied.,Point allocation applied.
+rom\ui\uGUIJobEmblem.arc|ui\00_message\ui\job_emblem.gmd|job_emblem_choice_reset_title,リセット方法を選択してください,Please select a reset method.,Please select a reset method.
+rom\ui\uGUIJobEmblem.arc|ui\00_message\ui\job_emblem.gmd|job_emblem_reset_pp,<UNIT PP>を消費してリセット,Reset by consuming <UNIT PP>,Reset by consuming <UNIT PP>
+rom\ui\uGUIJobEmblem.arc|ui\00_message\ui\job_emblem.gmd|job_emblem_reset_gs,黄金石を消費してリセット,Reset by consuming Golden Gemstone,Reset by consuming Golden Gemstone
+rom\ui\uGUIJobEmblem.arc|ui\00_message\ui\job_emblem.gmd|job_emblem_confirm_reset_pp,"<COL ffdc78><VAL PP></COL>を消費して
+割り振ったポイントをリセットしますか？","Do you want to reset the allocated points by
+consuming <COL ffdc78><VAL PP></COL>?","Do you want to reset the allocated points by
+consuming <COL ffdc78><VAL PP></COL>?"
+rom\ui\uGUIJobEmblem.arc|ui\00_message\ui\job_emblem.gmd|job_emblem_err_reset_pp_shortage,"<UNIT PP>が不足しています
+（所持数：<VAL>）","You do not have enough <UNIT PP>.
+(Current amount: <VAL>)","You do not have enough <UNIT PP>.
+(Current amount: <VAL>)"
+rom\ui\uGUIJobEmblem.arc|ui\00_message\ui\job_emblem.gmd|job_emblem_confirm_reset_gs,"<COL ffdc78>黄金石<VAL GS></COL>を消費して
+割り振ったポイントをリセットしますか？","Do you want to reset the allocated points by
+consuming<COL ffdc78><VAL GS> Golden
+Gemstone?</COL>","Do you want to reset the allocated points by
+consuming<COL ffdc78><VAL GS> Golden
+Gemstone?</COL>"
+rom\ui\uGUIJobEmblem.arc|ui\00_message\ui\job_emblem.gmd|job_emblem_err_reset_gs_shortage,"黄金石が不足しています
+（所持数：<VAL>）","You are running out of golden stones
+(number in possession：<VAL>)","You are running out of golden stones
+(number in possession：<VAL>)"
+rom\ui\uGUIJobEmblem.arc|ui\00_message\ui\job_emblem.gmd|job_emblem_open_online_shop,オンラインショップを開く,Open online shop,Open online shop
+rom\ui\uGUIJobEmblem.arc|ui\00_message\ui\job_emblem.gmd|job_emblem_notice_reset,割り振ったポイントをリセットしました,Allocated points reset,Allocated points reset
+rom\ui\uGUIJobEmblem.arc|ui\00_message\ui\job_emblem.gmd|job_emblem_err_not_release,まだ解放されていません,Not unlocked yet.,Not unlocked yet.
+rom\ui\uGUIJobEmblem.arc|ui\00_message\ui\job_emblem.gmd|job_emblem_guide_add,足す,Add,Add
+rom\ui\uGUIJobEmblem.arc|ui\00_message\ui\job_emblem.gmd|job_emblem_guide_sub,減らす,Reduce,Reduce
+rom\ui\uGUIJobEmblem.arc|ui\00_message\ui\job_emblem.gmd|job_emblem_item_sel_title,ジュエリーを選択してください,Please choose a jewelry,Please choose a jewelry
+rom\ui\uGUIJobEmblem.arc|ui\00_message\ui\job_emblem.gmd|job_emblem_crest_select_kind,継承方法を選択してください,Please select your augmentation method,Please select your augmentation method
+rom\ui\uGUIJobEmblem.arc|ui\00_message\ui\job_emblem.gmd|job_emblem_crest_select_kind_normal,通常継承,Normal augmentation,Normal augmentation
+rom\ui\uGUIJobEmblem.arc|ui\00_message\ui\job_emblem.gmd|job_emblem_crest_select_kind_gs,黄金石継承,Golden Gemstone augmentation,Golden Gemstone augmentation
+rom\ui\uGUIJobEmblem.arc|ui\00_message\ui\job_emblem.gmd|job_emblem_crest_confirm_normal,"ジュエリーを破壊して選択したスロットに
+クレストを通常継承しますか？
+ジュエリー：<VAL>
+継承成功率：<VAL>％
+継承失敗時：<COL AA1414>失敗するとジュエリーを失います</COL>
+以下のいずれかのクレストが継承されます","Do you want to augment a Crest to the selected
+slot by destroying the jewelry?
+Jewelry: <VAL>
+Augmentation Success Rate: <VAL>％
+In case of failure: <COL aa1414>You will lose the
+jewelry</COL>
+One of the following Crests will be inherited:","Do you want to augment a Crest to the selected
+slot by destroying the jewelry?
+Jewelry: <VAL>
+Augmentation Success Rate: <VAL>％
+In case of failure: <COL aa1414>You will lose the
+jewelry</COL>
+One of the following Crests will be inherited:"
+rom\ui\uGUIJobEmblem.arc|ui\00_message\ui\job_emblem.gmd|job_emblem_crest_confirm_gs,"ジュエリーを破壊して選択したスロットに
+クレストを<COL ffdc78>黄金石継承</COL>しますか？
+ジュエリー：<VAL>
+継承成功率：<VAL>％
+継承失敗時：<COL ffdc78>失敗してもジュエリーは失われません</COL>
+<COL ffdc78><UNTN GS> <VAL GS></COL>を消費します（所持数：<HAVE GS>）
+以下のいずれかのクレストが継承されます","Do you want to Augment a Crest onto the selected
+slot by destroying the jewelry?
+Jewelry: <VAL>
+Augmentation Success Rate: <VAL>％
+In case of failure: <COL ffdc78>The jewelry will
+not be lost</COL>
+<COL ffdc78>You will consume <VAL GS> <UNTN GS>
+</COL> (Current amount: <HAVE GS>)
+One of the following Crests will be inherited:","Do you want to Augment a Crest onto the selected
+slot by destroying the jewelry?
+Jewelry: <VAL>
+Augmentation Success Rate: <VAL>％
+In case of failure: <COL ffdc78>The jewelry will
+not be lost</COL>
+<COL ffdc78>You will consume <VAL GS> <UNTN GS>
+</COL> (Current amount: <HAVE GS>)
+One of the following Crests will be inherited:"
+rom\ui\uGUIJobEmblem.arc|ui\00_message\ui\job_emblem.gmd|job_emblem_crest_success_notice,継承に成功しました,Augmentation succeeded,Augmentation succeeded
+rom\ui\uGUIJobEmblem.arc|ui\00_message\ui\job_emblem.gmd|job_emblem_crest_failed_notice,継承に失敗しました,Augmentation failed,Augmentation failed
+rom\ui\uGUIJobEmblem.arc|ui\00_message\ui\job_emblem.gmd|job_emblem_crest_confirm_retry,"継承に失敗しました
+ジュエリーは失われませんでした
+もう一度、同じジュエリーで継承を試みますか？","The Augmentation failed.
+The jewelry was not lost.
+Would you like to attempt the Augmentation again
+with the same jewelry?","The Augmentation failed.
+The jewelry was not lost.
+Would you like to attempt the Augmentation again
+with the same jewelry?"
+rom\ui\uGUIJobEmblem.arc|ui\00_message\ui\job_emblem.gmd|job_emblem_break_confirm,"選択したスロットのクレストを破壊します
+よろしいですか？","Are you sure you want to destroy
+the crest in this slot?","Are you sure you want to destroy
+the crest in this slot?"
+rom\ui\uGUIJobEmblem.arc|ui\00_message\ui\job_emblem.gmd|job_emblem_break_notice,クレストを破壊しました,The crest has been broken.,The crest has been broken.
+rom\ui\uGUIJobEmblem.arc|ui\00_message\ui\job_emblem.gmd|relic_reset,リセット,Reset,Reset
+rom\ui\uGUIJobEmblem.arc|ui\00_message\ui\job_emblem.gmd|relic_title,Relic Weapon,Relic Weapon,Relic Weapon
+rom\ui\uGUIJobEmblem.arc|ui\00_message\ui\job_emblem.gmd|relic_sub_title,レリックウェポンメニュー,Relic Weapon,Relic Weapon
+rom\ui\uGUIJobEmblem.arc|ui\00_message\ui\job_emblem.gmd|relic_header_base,ベース,Base,Base
+rom\ui\uGUIJobEmblem.arc|ui\00_message\ui\job_emblem.gmd|relic_header_status,ステータス,Status,Status
+rom\ui\uGUIJobEmblem.arc|ui\00_message\ui\job_emblem.gmd|relic_not_have_emblem,"レリックウェポンを装備していない
+またはアイテムバッグ、保管ボックスにないため
+設定できません","Can't set because the relic weapon is not equipped
+or it is not in the item bag or storage box.","Can't set because the relic weapon is not equipped
+or it is not in the item bag or storage box."
+rom\ui\uGUIJobEmblem.arc|ui\00_message\ui\job_emblem.gmd|relic_point_name,RELIC POINTS,RELIC POINTS,RELIC POINTS
+rom\ui\uGUIJobEmblem.arc|ui\00_message\ui\job_emblem.gmd|relic_update_param,割り振る,Assign,Assign
+rom\ui\uGUIJobEmblem.arc|ui\00_message\ui\job_emblem.gmd|relic_err_level_max,これ以上レベルアップできません,Can't level up any more than this,Can't level up any more than this
+rom\ui\uGUIJobEmblem.arc|ui\00_message\ui\job_emblem.gmd|relic_err_pp_shortage,所持{U}または素材が不足しています,You do not have enough {U} or materials.,You do not have enough {U} or materials.
+rom\ui\uGUIJobEmblem.arc|ui\00_message\ui\job_emblem.gmd|relic_confirm_level_up,"レリックウェポンを強化します。よろしいですか？
+　消費：<VAL> {U}
+　獲得レリックポイント：<VAL EP>","Upgrade this relic weapon?
+Cost: <VAL> {U}
+Relic Points gained: <VAL EP>","Upgrade this relic weapon?
+Cost: <VAL> {U}
+Relic Points gained: <VAL EP>"
+rom\ui\uGUIJobEmblem.arc|ui\00_message\ui\job_emblem.gmd|relic_crest_open_lv,レリック<UNIT LV><VAL>で拡張可能,Expansion at Relic <UNIT LV><VAL>,Expansion at Relic <UNIT LV><VAL>
+rom\ui\uGUIJobEmblem.arc|ui\00_message\ui\job_emblem.gmd|relic_empty,空き,Empty,Empty
+rom\ui\uGUIJobEmblem.arc|ui\00_message\ui\job_emblem.gmd|relic_confirm_update_param,現在のポイント割り振りを適用しますか？,Apply the current point allocation?,Apply the current point allocation?
+rom\ui\uGUIJobEmblem.arc|ui\00_message\ui\job_emblem.gmd|relic_notice_update_param,ポイント割り振りを適用しました,Point allocation applied.,Point allocation applied.
+rom\ui\uGUIJobEmblem.arc|ui\00_message\ui\job_emblem.gmd|relic_choice_reset_title,リセット方法を選択してください,Please select a reset method.,Please select a reset method.
+rom\ui\uGUIJobEmblem.arc|ui\00_message\ui\job_emblem.gmd|relic_reset_pp,<UNIT PP>を消費してリセット,Reset by consuming <UNIT PP>,Reset by consuming <UNIT PP>
+rom\ui\uGUIJobEmblem.arc|ui\00_message\ui\job_emblem.gmd|relic_reset_gs,黄金石を消費してリセット,Reset by consuming Golden Gemstone,Reset by consuming Golden Gemstone
+rom\ui\uGUIJobEmblem.arc|ui\00_message\ui\job_emblem.gmd|relic_confirm_reset_pp,"<COL ffdc78><VAL PP></COL>を消費して
+割り振ったポイントをリセットしますか？","Do you want to reset the allocated points by
+consuming <COL ffdc78><VAL PP></COL>?","Do you want to reset the allocated points by
+consuming <COL ffdc78><VAL PP></COL>?"
+rom\ui\uGUIJobEmblem.arc|ui\00_message\ui\job_emblem.gmd|relic_err_reset_pp_shortage,"<UNIT PP>が不足しています
+（所持数：<VAL>）","You do not have enough <UNIT PP>.
+(Current amount: <VAL>)","You do not have enough <UNIT PP>.
+(Current amount: <VAL>)"
+rom\ui\uGUIJobEmblem.arc|ui\00_message\ui\job_emblem.gmd|relic_confirm_reset_gs,"<COL ffdc78>黄金石<VAL GS></COL>を消費して
+割り振ったポイントをリセットしますか？","Do you want to reset the allocated points by
+consuming<COL ffdc78><VAL GS> Golden
+Gemstone?</COL>","Do you want to reset the allocated points by
+consuming<COL ffdc78><VAL GS> Golden
+Gemstone?</COL>"
+rom\ui\uGUIJobEmblem.arc|ui\00_message\ui\job_emblem.gmd|relic_err_reset_gs_shortage,"黄金石が不足しています
+（所持数：<VAL>）","You are running out of golden stones
+(number in possession：<VAL>)","You are running out of golden stones
+(number in possession：<VAL>)"
+rom\ui\uGUIJobEmblem.arc|ui\00_message\ui\job_emblem.gmd|relic_open_online_shop,オンラインショップを開く,Open online shop,Open online shop
+rom\ui\uGUIJobEmblem.arc|ui\00_message\ui\job_emblem.gmd|relic_notice_reset,割り振ったポイントをリセットしました,Allocated points reset,Allocated points reset
+rom\ui\uGUIJobEmblem.arc|ui\00_message\ui\job_emblem.gmd|relic_err_not_release,まだ解放されていません,Not unlocked yet.,Not unlocked yet.
+rom\ui\uGUIJobEmblem.arc|ui\00_message\ui\job_emblem.gmd|relic_guide_add,足す,Add,Add
+rom\ui\uGUIJobEmblem.arc|ui\00_message\ui\job_emblem.gmd|relic_guide_sub,減らす,Reduce,Reduce
+rom\ui\uGUIJobEmblem.arc|ui\00_message\ui\job_emblem.gmd|relic_item_sel_title,ジュエリーを選択してください,Please choose a jewelry,Please choose a jewelry
+rom\ui\uGUIJobEmblem.arc|ui\00_message\ui\job_emblem.gmd|relic_crest_select_kind,継承方法を選択してください,Please select your augmentation method,Please select your augmentation method
+rom\ui\uGUIJobEmblem.arc|ui\00_message\ui\job_emblem.gmd|relic_crest_select_kind_normal,通常継承,Normal augmentation,Normal augmentation
+rom\ui\uGUIJobEmblem.arc|ui\00_message\ui\job_emblem.gmd|relic_crest_select_kind_gs,黄金石継承,Golden Gemstone augmentation,Golden Gemstone augmentation
+rom\ui\uGUIJobEmblem.arc|ui\00_message\ui\job_emblem.gmd|relic_crest_confirm_normal,"ジュエリーを破壊して選択したスロットに
+クレストを通常継承しますか？
+ジュエリー：<VAL>
+継承成功率：<VAL>％
+継承失敗時：<COL AA1414>失敗するとジュエリーを失います</COL>
+以下のいずれかのクレストが継承されます","Do you want to augment a Crest to the selected
+slot by destroying the jewelry?
+Jewelry: <VAL>
+Augmentation Success Rate: <VAL>％
+In case of failure: <COL aa1414>You will lose the
+jewelry</COL>
+One of the following Crests will be inherited:","Do you want to augment a Crest to the selected
+slot by destroying the jewelry?
+Jewelry: <VAL>
+Augmentation Success Rate: <VAL>％
+In case of failure: <COL aa1414>You will lose the
+jewelry</COL>
+One of the following Crests will be inherited:"
+rom\ui\uGUIJobEmblem.arc|ui\00_message\ui\job_emblem.gmd|relic_crest_confirm_gs,"ジュエリーを破壊して選択したスロットに
+クレストを<COL ffdc78>黄金石継承</COL>しますか？
+ジュエリー：<VAL>
+継承成功率：<VAL>％
+継承失敗時：<COL ffdc78>失敗してもジュエリーは失われません</COL>
+<COL ffdc78><UNTN GS> <VAL GS></COL>を消費します（所持数：<HAVE GS>）
+以下のいずれかのクレストが継承されます","Do you want to Augment a Crest onto the selected
+slot by destroying the jewelry?
+Jewelry: <VAL>
+Augmentation Success Rate: <VAL>％
+In case of failure: <COL ffdc78>The jewelry will
+not be lost</COL>
+<COL ffdc78>You will consume <VAL GS> <UNTN GS>
+</COL> (Current amount: <HAVE GS>)
+One of the following Crests will be inherited:","Do you want to Augment a Crest onto the selected
+slot by destroying the jewelry?
+Jewelry: <VAL>
+Augmentation Success Rate: <VAL>％
+In case of failure: <COL ffdc78>The jewelry will
+not be lost</COL>
+<COL ffdc78>You will consume <VAL GS> <UNTN GS>
+</COL> (Current amount: <HAVE GS>)
+One of the following Crests will be inherited:"
+rom\ui\uGUIJobEmblem.arc|ui\00_message\ui\job_emblem.gmd|relic_crest_success_notice,継承に成功しました,Augmentation succeeded,Augmentation succeeded
+rom\ui\uGUIJobEmblem.arc|ui\00_message\ui\job_emblem.gmd|relic_crest_failed_notice,継承に失敗しました,Augmentation failed,Augmentation failed
+rom\ui\uGUIJobEmblem.arc|ui\00_message\ui\job_emblem.gmd|relic_crest_confirm_retry,"継承に失敗しました
+ジュエリーは失われませんでした
+もう一度、同じジュエリーで継承を試みますか？","The Augmentation failed.
+The jewelry was not lost.
+Would you like to attempt the Augmentation again
+with the same jewelry?","The Augmentation failed.
+The jewelry was not lost.
+Would you like to attempt the Augmentation again
+with the same jewelry?"
+rom\ui\uGUIJobEmblem.arc|ui\00_message\ui\job_emblem.gmd|relic_break_confirm,"選択したスロットのクレストを破壊します
+よろしいですか？","Are you sure you want to destroy
+the crest in this slot?","Are you sure you want to destroy
+the crest in this slot?"
+rom\ui\uGUIJobEmblem.arc|ui\00_message\ui\job_emblem.gmd|relic_break_notice,クレストを破壊しました,The crest has been broken.,The crest has been broken.
+rom\ui\gui_cmn.arc|ui\00_message\enemy\enemy_name.gmd|ENEMY_NAME_429,ハイドラ,Hydra,Hydra
+rom\ui\gui_cmn.arc|ui\00_message\common\spot_name.gmd|SPOT_NAME_1322,ヴォイドレスタニア,Void Lestania,Void Lestania
+rom\ui\gui_cmn.arc|ui\00_message\common\stage_list.gmd|#561,ヴォイドレスタニア,Void Lestania,Void Lestania
+rom\ui\gui_cmn.arc|ui\00_message\ui\common_message.gmd|common_unit_mxp,MXP,MXP,MXP
+rom\ui\gui_cmn.arc|ui\00_message\named\named_param.gmd|namedparam_3252, アークハイドラ , Archydra , Archydra 
+rom\ui\gui_cmn.arc|ui\00_message\named\named_param.gmd|namedparam_3253, 戦備アークハイドラ（重装） , War-Ready Archydra (Heavy Armor) , War-Ready Archydra (Heavy Armor) 
+rom\ui\gui_cmn.arc|ui\00_message\common\item_name.gmd|#21505,Relict Weapon,Relict Weapon,Relict Weapon
+rom\ui\gui_cmn.arc|ui\00_message\common\item_name.gmd|#21506,レートアップチケット【XP】,XP Rate Ticket,XP Rate Ticket
+rom\ui\gui_cmn.arc|ui\00_message\common\item_name.gmd|#21507,レートアップチケット【ドロップ】,Item Drop Rate Ticket,Item Drop Rate Ticket
+rom\ui\gui_cmn.arc|ui\00_message\common\item_name.gmd|#21508,レートアップチケット【ゴールド】,Gold Rate Ticket,Gold Rate Ticket
+rom\ui\gui_cmn.arc|ui\00_message\common\item_name.gmd|#21509,レートアップチケット【BO】,BO Rate Ticket,BO Rate Ticket
+rom\ui\gui_cmn.arc|ui\00_message\common\item_name.gmd|#21510,レートアップチケット【HO】,HO Rate Ticket,HO Rate Ticket
+rom\ui\gui_cmn.arc|ui\00_message\common\item_name.gmd|#21511,レートアップチケット【JP】,JP Rate Ticket,JP Rate Ticket
+rom\ui\gui_cmn.arc|ui\00_message\common\item_name.gmd|#21512,レートアップチケット【AP】,AP Rate Ticket,AP Rate Ticket
+rom\ui\gui_cmn.arc|ui\00_message\common\item_name.gmd|#21513,レートアップチケット【PP】,PP Rate Ticket,PP Rate Ticket
+rom\ui\gui_cmn.arc|ui\00_message\common\item_name.gmd|#21514,レートアップチケット【リム】,Rift Rate Ticket,Rift Rate Ticket
+rom\ui\gui_cmn.arc|ui\00_message\common\item_name.gmd|#21515,ヴォイドソード,Voidborn Sword,Voidborn Sword
+rom\ui\gui_cmn.arc|ui\00_message\common\item_name.gmd|#21516,ヴォイドダガー,Voidborn Daggers,Voidborn Daggers
+rom\ui\gui_cmn.arc|ui\00_message\common\item_name.gmd|#21517,ヴォイドボウ,Voidborn Bow,Voidborn Bow
+rom\ui\gui_cmn.arc|ui\00_message\common\item_name.gmd|#21518,ヴォイドスタッフ,Voidborn Staff,Voidborn Staff
+rom\ui\gui_cmn.arc|ui\00_message\common\item_name.gmd|#21519,ヴォイドウォール,Voidborn Wall,Voidborn Wall
+rom\ui\gui_cmn.arc|ui\00_message\common\item_name.gmd|#21520,ヴォイドワンズ,Voidborn Wand,Voidborn Wand
+rom\ui\gui_cmn.arc|ui\00_message\common\item_name.gmd|#21521,ヴォイドセイバー,Voidborn Saber,Voidborn Saber
+rom\ui\gui_cmn.arc|ui\00_message\common\item_name.gmd|#21522,ヴォイドスペル,Voidborn Spell,Voidborn Spell
+rom\ui\gui_cmn.arc|ui\00_message\common\item_name.gmd|#21523,ヴォイドアームズ,Voidborn Arm,Voidborn Arm
+rom\ui\gui_cmn.arc|ui\00_message\common\item_name.gmd|#21524,ヴォイドランス,Voidborn Lance,Voidborn Lance
+rom\ui\gui_cmn.arc|ui\00_message\common\item_name.gmd|#21525,ヴォイドシミター,Voidborn Scimitar,Voidborn Scimitar
+rom\ui\gui_cmn.arc|ui\00_message\common\item_name.gmd|#21526,ヴォイドシールド,Voidborn Shield,Voidborn Shield
+rom\ui\gui_cmn.arc|ui\00_message\common\item_name.gmd|#21527,ヴォイドトーチ,Voidborn Torch,Voidborn Torch
+rom\ui\gui_cmn.arc|ui\00_message\common\item_name.gmd|#21528,ヴォイドクリスタル,Void Crystal,Void Crystal
+rom\ui\gui_cmn.arc|ui\00_message\common\item_name.gmd|#21529,ヴォイドスーパークリスタル,Void Super Crystal,Void Super Crystal
+rom\ui\gui_cmn.arc|ui\00_message\common\item_name.gmd|#21600,聖夜のスノーフレークシミター【氷雪】,Holy Night's Snowflake Scimitar (Frost),Holy Night's Snowflake Scimitar (Frost)
+rom\ui\gui_cmn.arc|ui\00_message\common\item_name.gmd|#21601,聖夜のスノーフレークシミター【常緑】,Holy Night's Snowflake Scimitar (Evergreen),Holy Night's Snowflake Scimitar (Evergreen)
+rom\ui\item_info.arc|ui\00_message\common\item_info.gmd|#21600,"聖夜の新雪のように輝く結晶のシミター
+その刃に力は宿らず
+ただ祝祭の喜びを宿す","A crystal scimitar that glitters like
+fresh snow on the holy night. Its edge
+carries no power, only festive cheer.","A crystal scimitar that glitters like
+fresh snow on the holy night. Its edge
+carries no power, only festive cheer."
+rom\ui\item_info.arc|ui\00_message\common\item_info.gmd|#21601,"聖夜の新雪のように輝く結晶のシミター
+その刃に力は宿らず
+ただ祝祭の喜びを宿す","A crystal scimitar that glitters like
+fresh snow on the holy night. Its edge
+carries no power, only festive cheer.","A crystal scimitar that glitters like
+fresh snow on the holy night. Its edge
+carries no power, only festive cheer."
