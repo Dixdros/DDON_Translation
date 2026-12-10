@@ -439,14 +439,6 @@ rom\ui\uGUIAchievement.arc|ui\00_message\achievement\achievement_info.gmd|ACHIEV
 10000フロアを踏破する","Clear 10000 floors
 in Bitterblack Maze 3.0","ビターブラックメイズ3.0で
 10000フロアを踏破する"
-rom\quest\q50901001.arc|ui\00_message\quest_info\q50901001_00.gmd|q50901001_00_49,"いたずら好きの雪だるまたちが
-淀みの地にあふれ、巨大な雪だるまが率いている
-群れを打ち払い、輝く雪の結晶を手に入れよ","Mischievous snowmen have overrun the
-stagnant land and a giant one leads them.
-Melt their ranks and claim the
-Sparkling Snow they carry.","いたずら好きの雪だるまたちが
-淀みの地にあふれ、巨大な雪だるまが率いている
-群れを打ち払い、輝く雪の結晶を手に入れよ"
 rom\quest\q50901001.arc|ui\00_message\quest_info\q50901001_00.gmd|q50901001_00_2071,制限時間内に巨大な雪だるまを討伐する,"Defeat the Giant Snowman
 within the time limit",制限時間内に巨大な雪だるまを討伐する
 rom\quest\q50901001.arc|ui\00_message\quest_info\q50901001_00.gmd|q50901001_00_2115,現れた雪だるまの妨害を排除する,Eliminate the interfering snowmen,現れた雪だるまの妨害を排除する
@@ -455,14 +447,6 @@ rom\quest\q50901001.arc|ui\00_message\examine_message\quest\quest_examine_q50901
 rom\quest\q50901001.arc|ui\00_message\examine_message\quest\quest_examine_q50901001.gmd|#1,冷気が集い 巨大な雪だるまが力を増す――！,The cold gathers and the Giant Snowman grows!,冷気が集い 巨大な雪だるまが力を増す――！
 rom\quest\q50901001.arc|ui\00_message\examine_message\quest\quest_examine_q50901001.gmd|#2,雪の吹きだまりから新たな雪だるまが現れる――,More snowmen emerge from the snowdrifts...,雪の吹きだまりから新たな雪だるまが現れる――
 rom\quest\q50901001.arc|ui\00_message\examine_message\quest\quest_examine_q50901001.gmd|#3,強力な雪だるまが現れる――！,Powerful snowmen are emerging!,強力な雪だるまが現れる――！
-rom\quest\q50901002.arc|ui\00_message\quest_info\q50901002_00.gmd|q50901002_00_49,"聖夜の寒さで雪だるまたちが力を増した
-歴戦の覚者だけが巨大な雪だるまを倒し
-輝く雪の結晶を手にできる","The snowmen have grown stronger in the
-holy night cold. Only seasoned Arisen
-can topple the giant snowman and
-claim the Sparkling Snow.","聖夜の寒さで雪だるまたちが力を増した
-歴戦の覚者だけが巨大な雪だるまを倒し
-輝く雪の結晶を手にできる"
 rom\quest\q50901002.arc|ui\00_message\quest_info\q50901002_00.gmd|q50901002_00_2071,制限時間内に巨大な雪だるまを討伐する,"Defeat the Giant Snowman
 within the time limit",制限時間内に巨大な雪だるまを討伐する
 rom\quest\q50901002.arc|ui\00_message\quest_info\q50901002_00.gmd|q50901002_00_2115,現れた雪だるまの妨害を排除する,Eliminate the interfering snowmen,現れた雪だるまの妨害を排除する
@@ -471,14 +455,6 @@ rom\quest\q50901002.arc|ui\00_message\examine_message\quest\quest_examine_q50901
 rom\quest\q50901002.arc|ui\00_message\examine_message\quest\quest_examine_q50901002.gmd|#1,冷気が集い 巨大な雪だるまが力を増す――！,The cold gathers and the Giant Snowman grows!,冷気が集い 巨大な雪だるまが力を増す――！
 rom\quest\q50901002.arc|ui\00_message\examine_message\quest\quest_examine_q50901002.gmd|#2,雪の吹きだまりから新たな雪だるまが現れる――,More snowmen emerge from the snowdrifts...,雪の吹きだまりから新たな雪だるまが現れる――
 rom\quest\q50901002.arc|ui\00_message\examine_message\quest\quest_examine_q50901002.gmd|#3,強力な雪だるまが現れる――！,Powerful snowmen are emerging!,強力な雪だるまが現れる――！
-rom\quest\q50902001.arc|ui\00_message\quest_info\q50902001_00.gmd|q50902001_00_40,"Re:ゼロから始める異世界生活とのコラボ！
-地下墓場が再びうごめき出した
-亡者を退け、コラボ報酬を手に入れよ","A collaboration with Re:Zero!
-The catacombs stir once more.
-Fight through the dead and claim
-the collaboration rewards.","Re:ゼロから始める異世界生活とのコラボ！
-地下墓場が再びうごめき出した
-亡者を退け、コラボ報酬を手に入れよ"
 rom\quest\q50902001.arc|ui\00_message\quest_info\q50902001_00.gmd|q50902001_00_1699,制限時間内にダンジョンの奥に潜む敵を討伐する,"Defeat the enemy lurking inside the dungeon
 within the time limit",制限時間内にダンジョンの奥に潜む敵を討伐する
 rom\quest\q50902001.arc|ui\00_message\quest_info\q50902001_00.gmd|q50902001_00_1700,扉を守る魔物を討伐する,Defeat the demons guarding the door,扉を守る魔物を討伐する
@@ -490,24 +466,8 @@ rom\quest\q50902001.arc|ui\00_message\examine_message\quest\quest_examine_q50902
 rom\quest\q50902001.arc|ui\00_message\examine_message\quest\quest_examine_q50902001.gmd|#3,シークレットボーナス！　残り時間《3分》追加！,"Secret Bonus! 
 3 minutes have been added to the remaining time",シークレットボーナス！　残り時間《3分》追加！
 rom\quest\q50902001.arc|ui\00_message\examine_message\quest\quest_examine_q50902001.gmd|#4,目標達成！　アイテムを回収しよう,Objective Complete! Claim your items!,目標達成！　アイテムを回収しよう
-rom\quest\q50902002.arc|ui\00_message\quest_info\q50902002_00.gmd|q50902002_00_43,"進撃の巨人とのコラボ！
-古き地に巨人たちがうろつく
-調査兵団のように戦い、報酬を手に入れよ","A collaboration with Attack on Titan!
-Giants roam the ancient grounds.
-Fight like the Survey Corps and
-earn Survey Corps Tokens.","進撃の巨人とのコラボ！
-古き地に巨人たちがうろつく
-調査兵団のように戦い、報酬を手に入れよ"
 rom\quest\q50902002.arc|ui\00_message\quest_info\q50902002_00.gmd|q50902002_00_1706,制限時間内に現れる敵を全滅する,Annihilate all enemies that appear within the time limit.,制限時間内に現れる敵を全滅する
 rom\quest\q50902002.arc|ui\00_message\quest_info\q50902002_00.gmd|q50902002_00_1707,最後の敵を討伐する,Defeat the final enemy,最後の敵を討伐する
-rom\quest\q50902003.arc|ui\00_message\quest_info\q50902003_00.gmd|q50902003_00_46,"ペルソナとのコラボ！
-古都に魔物の群れが巣食っている
-心を盗み、怪盗カードを手に入れよ","A collaboration with Persona!
-Shadows have taken the ancient city.
-Steal their hearts and
-collect Thief Cards.","ペルソナとのコラボ！
-古都に魔物の群れが巣食っている
-心を盗み、怪盗カードを手に入れよ"
 rom\quest\q50902003.arc|ui\00_message\quest_info\q50902003_00.gmd|q50902003_00_1724,制限時間内にモゴックを探し討伐する,Defeat Mogok within the time limit.,制限時間内にモゴックを探し討伐する
 rom\quest\q50902003.arc|ui\00_message\quest_info\q50902003_00.gmd|q50902003_00_1725,第１守備隊を討伐する,Defeat the 1st Garrison,第１守備隊を討伐する
 rom\quest\q50902003.arc|ui\00_message\quest_info\q50902003_00.gmd|q50902003_00_1726,第２守備隊を討伐する,Defeat the 2nd Garrison,第２守備隊を討伐する
@@ -544,26 +504,10 @@ rom\quest\q50902003.arc|ui\00_message\examine_message\quest\quest_examine_q50902
 rom\quest\q50902003.arc|ui\00_message\examine_message\quest\quest_examine_q50902003.gmd|#6,シークレットボーナス！　残り時間《3分》追加！,"Secret Bonus!
 3 minutes have been added to the remaining time.",シークレットボーナス！　残り時間《3分》追加！
 rom\quest\q50902003.arc|ui\00_message\examine_message\quest\quest_examine_q50902003.gmd|#7,最奥の魔物が目を覚ましたようだ――,A monster has awakened further inside...,最奥の魔物が目を覚ましたようだ――
-rom\quest\q50902005.arc|ui\00_message\quest_info\q50902005_00.gmd|q50902005_00_48,"オーバーロードとのコラボ！
-歪んだ礎からスカージが現れた
-討伐して純黒の玉を手に入れよ","A collaboration with Overlord!
-The Scourge rises from the corrupted
-foundation. Defeat it and claim
-Pure Black Jade.","オーバーロードとのコラボ！
-歪んだ礎からスカージが現れた
-討伐して純黒の玉を手に入れよ"
 rom\quest\q50902005.arc|ui\00_message\quest_info\q50902005_00.gmd|q50902005_00_1979,制限時間内に強力な侵食魔を討伐する,Defeat the powerful infected within the time limit,制限時間内に強力な侵食魔を討伐する
 rom\quest\q50902005.arc|ui\00_message\quest_info\q50902005_00.gmd|q50902005_00_1983,敵集団を殲滅し仲間の元に戻る,"Destroy the enemy group
 and return to your comrades",敵集団を殲滅し仲間の元に戻る
 rom\quest\q50902005.arc|ui\00_message\examine_message\quest\quest_examine_q50902005.gmd|#0,スカージの力に礎が反応している――,The Portcrystal reacts to the Scourge's power...,スカージの力に礎が反応している――
-rom\quest\q50902006.arc|ui\00_message\quest_info\q50902006_00.gmd|q50902006_00_49,"モンスターハンターとのコラボ狩猟！
-白き竜力の化身が再び現れた
-討伐してコラボ報酬を手に入れよ","A hunt in collaboration with Monster Hunter!
-The pale incarnation of Dragon Force has
-returned. Defeat it and earn
-Authentication Orbs.","モンスターハンターとのコラボ狩猟！
-白き竜力の化身が再び現れた
-討伐してコラボ報酬を手に入れよ"
 rom\quest\q50902006.arc|ui\00_message\quest_info\q50902006_00.gmd|q50902006_00_2071,制限時間内に竜力の化身を討伐する,"Defeat the Incarnation of Dragon Force
 within the time limit",制限時間内に竜力の化身を討伐する
 rom\quest\q50902006.arc|ui\00_message\quest_info\q50902006_00.gmd|q50902006_00_2115,現れた敵の妨害を排除する,Eliminate the interfering enemy,現れた敵の妨害を排除する
@@ -572,14 +516,6 @@ rom\quest\q50902006.arc|ui\00_message\examine_message\quest\quest_examine_q50902
 rom\quest\q50902006.arc|ui\00_message\examine_message\quest\quest_examine_q50902006.gmd|#1,竜力が集い 新たな竜の姿となる――！,"Dragon Force gathers, creating a new Dragon!",竜力が集い 新たな竜の姿となる――！
 rom\quest\q50902006.arc|ui\00_message\examine_message\quest\quest_examine_q50902006.gmd|#2,淀みから新たな戦徒が生み出される――,New foes emerge from the stagnation...,淀みから新たな戦徒が生み出される――
 rom\quest\q50902006.arc|ui\00_message\examine_message\quest\quest_examine_q50902006.gmd|#3,強力な戦徒が生み出される――！,Powerful foes are emerging!,強力な戦徒が生み出される――！
-rom\quest\q50902007.arc|ui\00_message\quest_info\q50902007_00.gmd|q50902007_00_53,"ストリートファイターとのコラボ！
-時間内に甲竜を討伐し
-報酬のコスチュームを選べ","A collaboration with Street Fighter!
-Defeat the Wisened Tarasque before time
-runs out and choose your fighter
-costume as a reward.","ストリートファイターとのコラボ！
-時間内に甲竜を討伐し
-報酬のコスチュームを選べ"
 rom\quest\q50902007.arc|ui\00_message\quest_info\q50902007_00.gmd|q50902007_00_2479,制限時間内に甲竜を討伐し《<SPOT 877>村》の安全を確保する,"Defeat the dragon within the time limit
 and secure the safety of 《 <SPOT 877> village》.",制限時間内に甲竜を討伐し《<SPOT 877>村》の安全を確保する
 rom\quest\q50902007.arc|ui\00_message\quest_info\q50902007_00.gmd|q50902007_00_2482,覚者隊の仲間を援護し 魔物を討伐する,"Cover the Arisen Corps comrades
@@ -610,14 +546,6 @@ rom\quest\q50902007.arc|ui\00_message\examine_message\quest\quest_examine_q50902
 rom\quest\q50902007.arc|ui\00_message\examine_message\quest\quest_examine_q50902007.gmd|#5,<NPC 21>が苦戦している――,<NPC 21> is struggling...,<NPC 21>が苦戦している――
 rom\quest\q50902007.arc|ui\00_message\examine_message\quest\quest_examine_q50902007.gmd|#6,加勢して撃退するとタイムボーナス,Assist in repelling it for a Time Bonus.,加勢して撃退するとタイムボーナス
 rom\quest\q50902007.arc|ui\00_message\examine_message\quest\quest_examine_q50902007.gmd|#7,タイムボーナス獲得に失敗,Failed to obtain the Time Bonus.,タイムボーナス獲得に失敗
-rom\quest\q50902010.arc|ui\00_message\quest_info\q50902010_00.gmd|q50902010_00_80,"パジャマでのコラボイベント！
-ズールが目覚めた
-討伐して報酬を手に入れよ","A cozy collaboration event!
-Zuhl has awakened. Defeat him in your
-finest sleepwear and claim
-the rewards.","パジャマでのコラボイベント！
-ズールが目覚めた
-討伐して報酬を手に入れよ"
 rom\quest\q50902010.arc|ui\00_message\quest_info\q50902010_00.gmd|q50902010_00_3058,ズールを討伐せよ,Defeat Zuhl.,ズールを討伐せよ
 rom\quest\q50902010.arc|ui\00_message\quest\q50902010.gmd|#0,オマイラ――覚えとけよ！,オマイラ――覚えとけよ！,オマイラ――覚えとけよ！
 rom\quest\q50902010.arc|ui\00_message\quest\q50902010.gmd|#1,おいおい――調子にのるなって,おいおい――調子にのるなって,おいおい――調子にのるなって

@@ -454,15 +454,6 @@ rom\ui\uGUIAchievement.arc|ui\00_message\achievement\achievement_info.gmd|ACHIEV
 10000フロアを踏破する","Clear 10000 floors
 in Bitterblack Maze 3.0","Terminer 10000 étages
 dans Bitterblack Maze 3.0"
-rom\quest\q50901001.arc|ui\00_message\quest_info\q50901001_00.gmd|q50901001_00_49,"いたずら好きの雪だるまたちが
-淀みの地にあふれ、巨大な雪だるまが率いている
-群れを打ち払い、輝く雪の結晶を手に入れよ","Mischievous snowmen have overrun the
-stagnant land and a giant one leads them.
-Melt their ranks and claim the
-Sparkling Snow they carry.","Des Snowmen farceurs ont envahi les terres
-de stagnation, menés par un géant.
-Faites fondre leurs rangs et récupérez
-la Sparkling Snow qu'ils transportent."
 rom\quest\q50901001.arc|ui\00_message\quest_info\q50901001_00.gmd|q50901001_00_2071,制限時間内に巨大な雪だるまを討伐する,"Defeat the Giant Snowman
 within the time limit","Vaincre le Giant Snowman
 dans le temps imparti"
@@ -472,15 +463,6 @@ rom\quest\q50901001.arc|ui\00_message\examine_message\quest\quest_examine_q50901
 rom\quest\q50901001.arc|ui\00_message\examine_message\quest\quest_examine_q50901001.gmd|#1,冷気が集い 巨大な雪だるまが力を増す――！,The cold gathers and the Giant Snowman grows!,Le froid s'intensifie et le Giant Snowman grandit !
 rom\quest\q50901001.arc|ui\00_message\examine_message\quest\quest_examine_q50901001.gmd|#2,雪の吹きだまりから新たな雪だるまが現れる――,More snowmen emerge from the snowdrifts...,D'autres Snowmen émergent des congères...
 rom\quest\q50901001.arc|ui\00_message\examine_message\quest\quest_examine_q50901001.gmd|#3,強力な雪だるまが現れる――！,Powerful snowmen are emerging!,De puissants Snowmen font leur apparition !
-rom\quest\q50901002.arc|ui\00_message\quest_info\q50901002_00.gmd|q50901002_00_49,"聖夜の寒さで雪だるまたちが力を増した
-歴戦の覚者だけが巨大な雪だるまを倒し
-輝く雪の結晶を手にできる","The snowmen have grown stronger in the
-holy night cold. Only seasoned Arisen
-can topple the giant snowman and
-claim the Sparkling Snow.","Les Snowmen ont gagné en force dans le froid
-de la nuit de Noël. Seuls des Arisen aguerris
-peuvent terrasser le Giant Snowman
-et récupérer la Sparkling Snow."
 rom\quest\q50901002.arc|ui\00_message\quest_info\q50901002_00.gmd|q50901002_00_2071,制限時間内に巨大な雪だるまを討伐する,"Defeat the Giant Snowman
 within the time limit","Vaincre le Giant Snowman
 dans le temps imparti"
@@ -490,15 +472,6 @@ rom\quest\q50901002.arc|ui\00_message\examine_message\quest\quest_examine_q50901
 rom\quest\q50901002.arc|ui\00_message\examine_message\quest\quest_examine_q50901002.gmd|#1,冷気が集い 巨大な雪だるまが力を増す――！,The cold gathers and the Giant Snowman grows!,Le froid s'intensifie et le Giant Snowman grandit !
 rom\quest\q50901002.arc|ui\00_message\examine_message\quest\quest_examine_q50901002.gmd|#2,雪の吹きだまりから新たな雪だるまが現れる――,More snowmen emerge from the snowdrifts...,D'autres Snowmen émergent des congères...
 rom\quest\q50901002.arc|ui\00_message\examine_message\quest\quest_examine_q50901002.gmd|#3,強力な雪だるまが現れる――！,Powerful snowmen are emerging!,De puissants Snowmen font leur apparition !
-rom\quest\q50902001.arc|ui\00_message\quest_info\q50902001_00.gmd|q50902001_00_40,"Re:ゼロから始める異世界生活とのコラボ！
-地下墓場が再びうごめき出した
-亡者を退け、コラボ報酬を手に入れよ","A collaboration with Re:Zero!
-The catacombs stir once more.
-Fight through the dead and claim
-the collaboration rewards.","Une collaboration avec Re:Zero !
-Les catacombes s'agitent à nouveau.
-Frayez-vous un chemin parmi les morts
-et obtenez les récompenses de l'événement."
 rom\quest\q50902001.arc|ui\00_message\quest_info\q50902001_00.gmd|q50902001_00_1699,制限時間内にダンジョンの奥に潜む敵を討伐する,"Defeat the enemy lurking inside the dungeon
 within the time limit","Vaincre l'ennemi tapi dans le donjon
 dans le temps imparti"
@@ -513,27 +486,9 @@ rom\quest\q50902001.arc|ui\00_message\examine_message\quest\quest_examine_q50902
 3 minutes have been added to the remaining time","Bonus secret !
 3 minutes ajoutées au temps restant."
 rom\quest\q50902001.arc|ui\00_message\examine_message\quest\quest_examine_q50902001.gmd|#4,目標達成！　アイテムを回収しよう,Objective Complete! Claim your items!,Objectif accompli ! Récupérez vos objets !
-rom\quest\q50902002.arc|ui\00_message\quest_info\q50902002_00.gmd|q50902002_00_43,"進撃の巨人とのコラボ！
-古き地に巨人たちがうろつく
-調査兵団のように戦い、報酬を手に入れよ","A collaboration with Attack on Titan!
-Giants roam the ancient grounds.
-Fight like the Survey Corps and
-earn Survey Corps Tokens.","Une collaboration avec L'Attaque des Titans !
-Des géants rôdent sur ces terres ancestrales.
-Combattez comme le bataillon d'exploration
-et obtenez des Survey Corps Tokens."
 rom\quest\q50902002.arc|ui\00_message\quest_info\q50902002_00.gmd|q50902002_00_1706,制限時間内に現れる敵を全滅する,Annihilate all enemies that appear within the time limit.,"Éliminer tous les ennemis
 dans le temps imparti."
 rom\quest\q50902002.arc|ui\00_message\quest_info\q50902002_00.gmd|q50902002_00_1707,最後の敵を討伐する,Defeat the final enemy,Vaincre le dernier ennemi
-rom\quest\q50902003.arc|ui\00_message\quest_info\q50902003_00.gmd|q50902003_00_46,"ペルソナとのコラボ！
-古都に魔物の群れが巣食っている
-心を盗み、怪盗カードを手に入れよ","A collaboration with Persona!
-Shadows have taken the ancient city.
-Steal their hearts and
-collect Thief Cards.","Une collaboration avec Persona !
-Les ombres ont envahi la cité antique.
-Volez leur cœur et récupérez
-des Thief Cards."
 rom\quest\q50902003.arc|ui\00_message\quest_info\q50902003_00.gmd|q50902003_00_1724,制限時間内にモゴックを探し討伐する,Defeat Mogok within the time limit.,Vaincre Mogok dans le temps imparti.
 rom\quest\q50902003.arc|ui\00_message\quest_info\q50902003_00.gmd|q50902003_00_1725,第１守備隊を討伐する,Defeat the 1st Garrison,Vaincre la 1re garnison
 rom\quest\q50902003.arc|ui\00_message\quest_info\q50902003_00.gmd|q50902003_00_1726,第２守備隊を討伐する,Defeat the 2nd Garrison,Vaincre la 2e garnison
@@ -572,30 +527,12 @@ rom\quest\q50902003.arc|ui\00_message\examine_message\quest\quest_examine_q50902
 3 minutes have been added to the remaining time.","Bonus secret !
 3 minutes ajoutées au temps restant."
 rom\quest\q50902003.arc|ui\00_message\examine_message\quest\quest_examine_q50902003.gmd|#7,最奥の魔物が目を覚ましたようだ――,A monster has awakened further inside...,Un monstre s'est réveillé plus loin...
-rom\quest\q50902005.arc|ui\00_message\quest_info\q50902005_00.gmd|q50902005_00_48,"オーバーロードとのコラボ！
-歪んだ礎からスカージが現れた
-討伐して純黒の玉を手に入れよ","A collaboration with Overlord!
-The Scourge rises from the corrupted
-foundation. Defeat it and claim
-Pure Black Jade.","Une collaboration avec Overlord !
-Le Scourge surgit des fondations corrompues.
-Vainquez-le et récupérez
-du Pure Black Jade."
 rom\quest\q50902005.arc|ui\00_message\quest_info\q50902005_00.gmd|q50902005_00_1979,制限時間内に強力な侵食魔を討伐する,Defeat the powerful infected within the time limit,"Vaincre le puissant ennemi infecté
 dans le temps imparti"
 rom\quest\q50902005.arc|ui\00_message\quest_info\q50902005_00.gmd|q50902005_00_1983,敵集団を殲滅し仲間の元に戻る,"Destroy the enemy group
 and return to your comrades","Éliminer le groupe ennemi
 et rejoindre vos camarades"
 rom\quest\q50902005.arc|ui\00_message\examine_message\quest\quest_examine_q50902005.gmd|#0,スカージの力に礎が反応している――,The Portcrystal reacts to the Scourge's power...,Le Portcrystal réagit au pouvoir du Scourge...
-rom\quest\q50902006.arc|ui\00_message\quest_info\q50902006_00.gmd|q50902006_00_49,"モンスターハンターとのコラボ狩猟！
-白き竜力の化身が再び現れた
-討伐してコラボ報酬を手に入れよ","A hunt in collaboration with Monster Hunter!
-The pale incarnation of Dragon Force has
-returned. Defeat it and earn
-Authentication Orbs.","Une chasse en collaboration avec Monster Hunter !
-L'incarnation pâle de la Dragon Force est revenue.
-Vainquez-la et obtenez
-des Authentication Orbs."
 rom\quest\q50902006.arc|ui\00_message\quest_info\q50902006_00.gmd|q50902006_00_2071,制限時間内に竜力の化身を討伐する,"Defeat the Incarnation of Dragon Force
 within the time limit","Vaincre l'Incarnation of Dragon Force
 dans le temps imparti"
@@ -605,15 +542,6 @@ rom\quest\q50902006.arc|ui\00_message\examine_message\quest\quest_examine_q50902
 rom\quest\q50902006.arc|ui\00_message\examine_message\quest\quest_examine_q50902006.gmd|#1,竜力が集い 新たな竜の姿となる――！,"Dragon Force gathers, creating a new Dragon!",La Dragon Force se concentre et crée un dragon !
 rom\quest\q50902006.arc|ui\00_message\examine_message\quest\quest_examine_q50902006.gmd|#2,淀みから新たな戦徒が生み出される――,New foes emerge from the stagnation...,De nouveaux ennemis émergent de la stagnation...
 rom\quest\q50902006.arc|ui\00_message\examine_message\quest\quest_examine_q50902006.gmd|#3,強力な戦徒が生み出される――！,Powerful foes are emerging!,De puissants ennemis font leur apparition !
-rom\quest\q50902007.arc|ui\00_message\quest_info\q50902007_00.gmd|q50902007_00_53,"ストリートファイターとのコラボ！
-時間内に甲竜を討伐し
-報酬のコスチュームを選べ","A collaboration with Street Fighter!
-Defeat the Wisened Tarasque before time
-runs out and choose your fighter
-costume as a reward.","Une collaboration avec Street Fighter !
-Vainquez le Wisened Tarasque avant la fin
-du temps imparti et choisissez un costume
-de combattant en récompense."
 rom\quest\q50902007.arc|ui\00_message\quest_info\q50902007_00.gmd|q50902007_00_2479,制限時間内に甲竜を討伐し《<SPOT 877>村》の安全を確保する,"Defeat the dragon within the time limit
 and secure the safety of 《 <SPOT 877> village》.","Vaincre le dragon dans le temps imparti
 et protéger le village de 《 <SPOT 877>》."
@@ -656,15 +584,6 @@ rom\quest\q50902007.arc|ui\00_message\examine_message\quest\quest_examine_q50902
 rom\quest\q50902007.arc|ui\00_message\examine_message\quest\quest_examine_q50902007.gmd|#5,<NPC 21>が苦戦している――,<NPC 21> is struggling...,<NPC 21> est en difficulté...
 rom\quest\q50902007.arc|ui\00_message\examine_message\quest\quest_examine_q50902007.gmd|#6,加勢して撃退するとタイムボーナス,Assist in repelling it for a Time Bonus.,Aidez à le repousser pour un bonus de temps.
 rom\quest\q50902007.arc|ui\00_message\examine_message\quest\quest_examine_q50902007.gmd|#7,タイムボーナス獲得に失敗,Failed to obtain the Time Bonus.,Impossible d'obtenir le bonus de temps.
-rom\quest\q50902010.arc|ui\00_message\quest_info\q50902010_00.gmd|q50902010_00_80,"パジャマでのコラボイベント！
-ズールが目覚めた
-討伐して報酬を手に入れよ","A cozy collaboration event!
-Zuhl has awakened. Defeat him in your
-finest sleepwear and claim
-the rewards.","Une collaboration tout en douceur !
-Zuhl s'est réveillé. Vainquez-le dans
-votre plus beau pyjama et récupérez
-les récompenses."
 rom\quest\q50902010.arc|ui\00_message\quest_info\q50902010_00.gmd|q50902010_00_3058,ズールを討伐せよ,Defeat Zuhl.,Vaincre Zuhl.
 rom\quest\q50902010.arc|ui\00_message\quest\q50902010.gmd|#0,オマイラ――覚えとけよ！,オマイラ――覚えとけよ！,Vous autres... vous me le paierez !
 rom\quest\q50902010.arc|ui\00_message\quest\q50902010.gmd|#1,おいおい――調子にのるなって,おいおい――調子にのるなって,"Hé, hé... ne prenez pas la grosse tête !"
