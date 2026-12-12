@@ -1,4 +1,4 @@
-﻿id,japanese,english,translation
+id,japanese,english,translation
 rom\quest\q60301055.arc|ui\00_message\examine_message\quest\quest_examine_q60301055.gmd|#0,エントの去った跡に沢山の木が転がっている,Trees are scattered in the Ent's wake.,エントの去った跡に沢山の木が転がっている
 rom\quest\q60301056.arc|ui\00_message\examine_message\quest\quest_examine_q60301056.gmd|#0,見たこともない不思議な雰囲気の「閃きの果実」を貰った,"Received a [Fruit of Inspiration] with a
 never before seen, strange aura.",見たこともない不思議な雰囲気の「閃きの果実」を貰った
@@ -265,7 +265,7 @@ Used to raise the level of relic weapons.","ヴォイドの力を宿した結晶
 rom\ui\item_info.arc|ui\00_message\common\item_info.gmd|#21529,"ヴォイドの力が凝縮された結晶
 レリックウェポンを高いレベルへ上げるのに使う","A highly concentrated crystal of Void power.
 Used to raise relic weapons to higher levels.","ヴォイドの力が凝縮された結晶
-レリックウェポンを高いレベルへ上げるのに使う"
+レリックウェポンをより高いレベルに上げるのに使う"
 rom\ui\item_info.arc|ui\00_message\common\item_info.gmd|#21530,"ハードコアモードで生き抜いた証
 特別な生産の素材として使われる","A proof of survival earned in Hardcore Mode.
 Used as a material for special crafts.","ハードコアモードで生き抜いた証
@@ -421,24 +421,24 @@ rom\ui\uGUIAchievement.arc|ui\00_message\achievement\achievement_info.gmd|ACHIEV
 rom\ui\uGUIAchievement.arc|ui\00_message\achievement\achievement_info.gmd|ACHIEVEMENT_INFO_4015,ハイドラを500体討伐する,Defeat 500 Hydras,ハイドラを500体討伐する
 rom\ui\uGUIAchievement.arc|ui\00_message\achievement\achievement_info.gmd|ACHIEVEMENT_INFO_4016,"ビターブラックメイズ3.0で
 100フロアを踏破する","Clear 100 floors
-in Bitterblack Maze 3.0","ビターブラックメイズ3.0で
-100フロアを踏破する"
+in Bitterblack Maze 3.0","黒呪の迷宮 3.0で
+100層を踏破する"
 rom\ui\uGUIAchievement.arc|ui\00_message\achievement\achievement_info.gmd|ACHIEVEMENT_INFO_4017,"ビターブラックメイズ3.0で
 500フロアを踏破する","Clear 500 floors
-in Bitterblack Maze 3.0","ビターブラックメイズ3.0で
-500フロアを踏破する"
+in Bitterblack Maze 3.0","黒呪の迷宮 3.0で
+500層を踏破する"
 rom\ui\uGUIAchievement.arc|ui\00_message\achievement\achievement_info.gmd|ACHIEVEMENT_INFO_4018,"ビターブラックメイズ3.0で
 2000フロアを踏破する","Clear 2000 floors
-in Bitterblack Maze 3.0","ビターブラックメイズ3.0で
-2000フロアを踏破する"
+in Bitterblack Maze 3.0","黒呪の迷宮 3.0で
+2000層を踏破する"
 rom\ui\uGUIAchievement.arc|ui\00_message\achievement\achievement_info.gmd|ACHIEVEMENT_INFO_4019,"ビターブラックメイズ3.0で
 5000フロアを踏破する","Clear 5000 floors
-in Bitterblack Maze 3.0","ビターブラックメイズ3.0で
-5000フロアを踏破する"
+in Bitterblack Maze 3.0","黒呪の迷宮 3.0で
+5000層を踏破する"
 rom\ui\uGUIAchievement.arc|ui\00_message\achievement\achievement_info.gmd|ACHIEVEMENT_INFO_4020,"ビターブラックメイズ3.0で
 10000フロアを踏破する","Clear 10000 floors
-in Bitterblack Maze 3.0","ビターブラックメイズ3.0で
-10000フロアを踏破する"
+in Bitterblack Maze 3.0","黒呪の迷宮 3.0で
+10000層を踏破する"
 rom\quest\q50901001.arc|ui\00_message\quest_info\q50901001_00.gmd|#1,"いたずら好きの雪だるまたちが
 淀みの地にあふれ、巨大な雪だるまが率いている
 群れを打ち払い、輝く雪の結晶を手に入れよ","Mischievous snowmen have overrun the
@@ -615,7 +615,7 @@ rom\quest\q50902010.arc|ui\00_message\quest_info\q50902010_00.gmd|#1,"パジャ�
 討伐して報酬を手に入れよ","A cozy collaboration event!
 Zuhl has awakened. Defeat him in your
 finest sleepwear and claim
-the rewards.","パジャマでのコラボイベント！
+the rewards.","パジャマ姿で挑むコラボイベント！
 ズールが目覚めた
 討伐して報酬を手に入れよ"
 rom\quest\q50902010.arc|ui\00_message\quest_info\q50902010_00.gmd|q50902010_00_3058,ズールを討伐せよ,Defeat Zuhl.,ズールを討伐せよ
@@ -759,7 +759,7 @@ rom\quest\q60399003.arc|ui\00_message\quest\q60399003.gmd|#7,"その後、次の
 リムストーンの間で休めます
 ただし、扉は封じられています","Then you rest in a Rift Stone chamber
 before the next floor. But beware:
-the doors are sealed.","その後、次の層の前に
+the doors are sealed.","その後、次の層へ進む前に
 リムストーンの間で休めます
 ただし、扉は封じられています"
 rom\quest\q60399003.arc|ui\00_message\quest\q60399003.gmd|#8,"扉から外へ出てしまうと
@@ -772,13 +772,13 @@ rom\quest\q60399003.arc|ui\00_message\quest\q60399003.gmd|#9,"敵は層を進む
 and they measure themselves against
 your equipment.","敵は層を進むごとに強くなり
 あなたの装備に合わせて
-力を変えてきます"
+強さが変化します"
 rom\quest\q60399003.arc|ui\00_message\quest\q60399003.gmd|#10,"宝箱や採取場所、魔物そのものが
 装備を落とします
 進行は保存されるので、いつでも再開できます","Chests, gathering spots and the monsters
 themselves hold equipment. Your progress
-is kept, so you can always resume.","宝箱や採取場所、魔物そのものが
-装備を落とします
+is kept, so you can always resume.","宝箱や採取場所、魔物からも
+装備が手に入ります
 進行は保存されるので、いつでも再開できます"
 rom\quest\q60399003.arc|ui\00_message\quest\q60399003.gmd|#11,"最後まで辿り着くと、層ごとの竜の印と
 封印された箱が手に入ります
@@ -804,7 +804,7 @@ The maze is open to you now. Good luck!","旅が終わったら、次に挑む�
 rom\quest\q60399004.arc|ui\00_message\quest_info\q60399004_00.gmd|q60399004_00_0,新たな装い,A New Look,新たな装い
 rom\quest\q60399004.arc|ui\00_message\quest_info\q60399004_00.gmd|q60399004_00_1,"レントンが集めた装備の見た目を
 貸してくれるようだ","Renton offers to lend you the appearance
-of equipment you have collected","レントンが集めた装備の見た目を
+of equipment you have collected","レントンが、これまで集めた装備の見た目を
 貸してくれるようだ"
 rom\quest\q60399004.arc|ui\00_message\quest_info\q60399004_00.gmd|q60399004_00_2,"<NPC 1029>の見た目コレクションで
 見た目装備を1つ身に着ける","Wear a piece in a dress slot via Transmog
@@ -848,9 +848,9 @@ rom\quest\q60399004.arc|ui\00_message\quest\q60399004.gmd|#6,"表示されるの
 身に着けられるものだけだ
 武器は別のカテゴリで、自分の職業のものだけだ","My collection only shows what fits your
 current vocation. Weapons have their own
-category, for your vocation only.","表示されるのは今の職業で
+category, for your vocation only.","表示されるのは今のジョブで
 身に着けられるものだけだ
-武器は別のカテゴリで、自分の職業のものだけだ"
+武器は別のカテゴリで、自分のジョブのものだけだ"
 rom\quest\q60399004.arc|ui\00_message\quest\q60399004.gmd|#7,"数が多いと、部位ごとに分けて表示される
 見た目を変えたくなったら
 いつでも来い","If you own many pieces, the menu splits
@@ -871,7 +871,7 @@ rom\quest\q60399005.arc|ui\00_message\quest_info\q60399005_00.gmd|q60399005_00_2
 rom\quest\q60399005.arc|ui\00_message\quest_info\q60399005_00.gmd|q60399005_00_3,<STG 200>の<NPC 1029>に報告する,Report to <NPC 1029> in <STG 200>,<STG 200>の<NPC 1029>に報告する
 rom\quest\q60399005.arc|ui\00_message\quest\q60399005.gmd|#0,"職業を極めたな、覚者
 だが、道はそこで終わりじゃない","You've reached the peak of your vocation,
-Arisen. But that isn't the end of the road.","職業を極めたな、覚者
+Arisen. But that isn't the end of the road.","ジョブを極めたな、覚者
 だが、道はそこで終わりじゃない"
 rom\quest\q60399005.arc|ui\00_message\quest\q60399005.gmd|#1,"レベル95からは、敵を倒すと
 マスター経験値が手に入る
@@ -884,7 +884,7 @@ rom\quest\q60399005.arc|ui\00_message\quest\q60399005.gmd|#2,"マスターラン
 最大でランク100まで上がる
 ランクが上がるたびにマスターポイントを得る","Your Master Rank is shared by all of your
 vocations, up to rank 100. Each new rank
-grants you a Master Point.","マスターランクはすべての職業で共通だ
+grants you a Master Point.","マスターランクはすべてのジョブで共通だ
 最大でランク100まで上がる
 ランクが上がるたびにマスターポイントを得る"
 rom\quest\q60399005.arc|ui\00_message\quest\q60399005.gmd|#3,"まずは最初のポイントを手に入れてこい
@@ -913,7 +913,7 @@ rom\quest\q60399005.arc|ui\00_message\quest\q60399005.gmd|#7,"パークはすべ
 やり直したいときは
 5000プレイポイントで全部リセットできる","Your perks work on every vocation.
 If you want to start over, a full reset
-costs 5000 Play Points.","パークはすべての職業で有効だ
+costs 5000 Play Points.","パークはすべてのジョブで有効だ
 やり直したいときは
 5000プレイポイントで全部リセットできる"
 rom\quest\q60399005.arc|ui\00_message\quest\q60399005.gmd|#8,"マスターランク2になったら
@@ -986,7 +986,7 @@ your next journey.","最後まで辿り着くと、層ごとの<COL ffdc78>竜�
 <COL 78f5ff>最果てのディードボックス</COL>
 <COL 78f5ff>黒呪のリングボックス</COL>を入手できます
 交換所で鑑定してもらいましょう
-次の旅の前に、案内人で
+次の旅の前に、案内人に話しかけて
 迷宮をリセットしてください"
 rom\tguide\tutorial_guide_448.arc|ui\00_message\tutorial_guide\steps\tutorial_guide_step448.gmd|TUTORIAL_STEP_1210,"<COL ffdc78>《レリックウェポン》</COL>は
 虚無の力で鍛えられた武器です
@@ -1000,7 +1000,7 @@ Each vocation has its own Relic Weapon.","<COL ffdc78>《レリックウェポ�
 虚無の力で鍛えられた武器です
 黒騎士がレスタニアを征服した
 別の時間軸から来たものです
-職業ごとに専用のレリックウェポンがあります"
+ジョブごとに専用のレリックウェポンがあります"
 rom\tguide\tutorial_guide_448.arc|ui\00_message\tutorial_guide\steps\tutorial_guide_step448.gmd|TUTORIAL_STEP_1211,"レリックウェポンは<COL ffdc78>使い手と共に成長</COL>します
 レリックウェポンごとに
 個別のレベルとステータスを持ち
@@ -1040,7 +1040,7 @@ It cannot be sold, traded or stored.
 Your own equipment is never touched.","選ぶのは<COL ffdc78>無料</COL>です　選んだ装備は
 <COL ffdc78>借り物</COL>として見た目装備の枠に入ります
 外したり替えたりすると消えます
-売却・譲渡・預けることはできません
+売る・渡す・預けることはできません
 あなた自身の装備には影響しません"
 rom\tguide\tutorial_guide_449.arc|ui\00_message\tutorial_guide\steps\tutorial_guide_step449.gmd|TUTORIAL_STEP_1222,"表示されるのは今の<COL ffdc78>職業</COL>と<COL ffdc78>性別</COL>で
 身に着けられるものだけです
@@ -1052,10 +1052,10 @@ current <COL ffdc78>vocation</COL> and <COL ffdc78>gender</COL>.
 <COL ffdc78>Weapons</COL> have their own category and
 only show weapons your vocation can wield.
 With many pieces, the menu is split
-by slot and into pages.","表示されるのは今の<COL ffdc78>職業</COL>と<COL ffdc78>性別</COL>で
+by slot and into pages.","表示されるのは今の<COL ffdc78>ジョブ</COL>と<COL ffdc78>性別</COL>で
 身に着けられるものだけです
 <COL ffdc78>武器</COL>は別のカテゴリで
-今の職業で使える武器だけが表示されます
+今のジョブで使える武器だけが表示されます
 数が多いときは部位ごと・ページごとに
 分かれて表示されます"
 rom\tguide\tutorial_guide_450.arc|ui\00_message\tutorial_guide\steps\tutorial_guide_step450.gmd|TUTORIAL_STEP_1230,"<COL ffdc78>レベル95</COL>からは敵を倒すと
@@ -1069,7 +1069,7 @@ Your Master Rank is <COL ffdc78>shared by all
 vocations</COL> and goes up to <COL ffdc78>MR 100</COL>.","<COL ffdc78>レベル95</COL>からは敵を倒すと
 <COL ffdc78>マスター経験値</COL>が手に入り
 <COL ffdc78>マスターランク</COL>（MR）が上がります
-マスターランクは<COL ffdc78>すべての職業で共通</COL>で
+マスターランクは<COL ffdc78>すべてのジョブで共通</COL>で
 <COL ffdc78>MR100</COL>まで上がります"
 rom\tguide\tutorial_guide_450.arc|ui\00_message\tutorial_guide\steps\tutorial_guide_step450.gmd|TUTORIAL_STEP_1231,"ランクが上がるたびに<COL ffdc78>マスターポイント</COL>を
 1つ得ます　レントンのメニューの
@@ -1095,9 +1095,9 @@ Perks work on every vocation.
 A full reset of all points costs
 <COL ffdc78>5000 Play Points</COL> of the active vocation.","獲得量アップ：経験値、ゴールド、BO、HO
 プレイポイント+1％（1ポイントごと）
-パークはすべての職業で有効です
+パークはすべてのジョブで有効です
 すべてのポイントのリセットには
-現在の職業の<COL ffdc78>5000プレイポイント</COL>が必要です"
+現在のジョブの<COL ffdc78>5000プレイポイント</COL>が必要です"
 rom\ui\uGUIJobEmblem.arc|ui\00_message\ui\job_emblem.gmd|job_emblem_reset,リセット,Reset,リセット
 rom\ui\uGUIJobEmblem.arc|ui\00_message\ui\job_emblem.gmd|job_emblem_title,Job Emblem,Vocation Emblem,Job Emblem
 rom\ui\uGUIJobEmblem.arc|ui\00_message\ui\job_emblem.gmd|job_emblem_sub_title,ジョブエンブレムメニュー,Vocation Emblem,ジョブエンブレムメニュー
@@ -1318,9 +1318,9 @@ rom\ui\gui_cmn.arc|ui\00_message\enemy\enemy_name.gmd|ENEMY_NAME_429,ハイド�
 rom\ui\gui_cmn.arc|ui\00_message\common\spot_name.gmd|SPOT_NAME_1322,ヴォイドレスタニア,Void Lestania,ヴォイドレスタニア
 rom\ui\gui_cmn.arc|ui\00_message\common\stage_list.gmd|#561,ヴォイドレスタニア,Void Lestania,ヴォイドレスタニア
 rom\ui\gui_cmn.arc|ui\00_message\ui\common_message.gmd|common_unit_mxp,MXP,MXP,MXP
-rom\ui\gui_cmn.arc|ui\00_message\named\named_param.gmd|namedparam_3252, アークハイドラ , Archydra , アークハイドラ 
-rom\ui\gui_cmn.arc|ui\00_message\named\named_param.gmd|namedparam_3253, 戦備アークハイドラ（重装） , War-Ready Archydra (Heavy Armor) , 戦備アークハイドラ（重装） 
-rom\ui\gui_cmn.arc|ui\00_message\common\item_name.gmd|#21505,Relict Weapon,Relict Weapon,Relict Weapon
+rom\ui\gui_cmn.arc|ui\00_message\named\named_param.gmd|namedparam_3252, アークハイドラ , Archydra ,アークハイドラ
+rom\ui\gui_cmn.arc|ui\00_message\named\named_param.gmd|namedparam_3253, 戦備アークハイドラ（重装） , War-Ready Archydra (Heavy Armor) ,戦甲アークハイドラ・重装
+rom\ui\gui_cmn.arc|ui\00_message\common\item_name.gmd|#21505,Relict Weapon,Relict Weapon,レリックウェポン
 rom\ui\gui_cmn.arc|ui\00_message\common\item_name.gmd|#21506,レートアップチケット【XP】,XP Rate Ticket,レートアップチケット【XP】
 rom\ui\gui_cmn.arc|ui\00_message\common\item_name.gmd|#21507,レートアップチケット【ドロップ】,Item Drop Rate Ticket,レートアップチケット【ドロップ】
 rom\ui\gui_cmn.arc|ui\00_message\common\item_name.gmd|#21508,レートアップチケット【ゴールド】,Gold Rate Ticket,レートアップチケット【ゴールド】
